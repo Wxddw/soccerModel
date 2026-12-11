@@ -1,0 +1,2978 @@
+{
+  "as_of": "2026-12-11",
+  "scope": "football library folder metadata only; no private file identifiers; migration status explicit",
+  "listed_count": 495,
+  "listing_complete": true,
+  "items": [
+    {
+      "name": "R6321_20261210_four_module_audit.zip",
+      "size_bytes": 375926,
+      "relative_path": "R6321_20261210_four_module_audit.zip",
+      "status": "original_bytes_verified_and_uploaded"
+    },
+    {
+      "name": "R6321_20261210_research.zip",
+      "size_bytes": 398054,
+      "relative_path": "R6321_20261210_research.zip",
+      "status": "original_bytes_verified_and_uploaded"
+    },
+    {
+      "name": "R6.3.19_Historical_Training_Pilot.zip",
+      "size_bytes": 63609,
+      "relative_path": "R6.3.19_Historical_Training_Pilot.zip",
+      "status": "raw_byte_materialization_denied"
+    },
+    {
+      "name": "R6.3.19_MARGINAL_PERSIST_G4_CAL_Shadow.zip",
+      "size_bytes": 53155,
+      "relative_path": "R6.3.19_MARGINAL_PERSIST_G4_CAL_Shadow.zip",
+      "status": "raw_byte_materialization_denied"
+    },
+    {
+      "name": "R6.3.18_FR_Risk_Audit_Shadow.zip",
+      "size_bytes": 39931,
+      "relative_path": "R6.3.18_FR_Risk_Audit_Shadow.zip",
+      "status": "raw_byte_materialization_denied"
+    },
+    {
+      "name": "R6.3.18_OLC_R_EMC_PERSIST_Shadow.zip",
+      "size_bytes": 35631,
+      "relative_path": "R6.3.18_OLC_R_EMC_PERSIST_Shadow.zip",
+      "status": "raw_byte_materialization_denied"
+    },
+    {
+      "name": "R6.3.17_DTC_GATE_Shadow.zip",
+      "size_bytes": 25215,
+      "relative_path": "R6.3.17_DTC_GATE_Shadow.zip",
+      "status": "raw_byte_materialization_denied"
+    },
+    {
+      "name": "R6.3.16_EMC_GATE_ETC_DUAL_Shadow.zip",
+      "size_bytes": 15996,
+      "relative_path": "R6.3.16_EMC_GATE_ETC_DUAL_Shadow.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R6.3.15_EMC_ETC_Shadow.zip",
+      "size_bytes": 8562,
+      "relative_path": "R6.3.15_EMC_ETC_Shadow.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6314_jsl_rc_audit(1).py",
+      "size_bytes": 4081,
+      "relative_path": "r6314_jsl_rc_audit(1).py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6314_jsl_rc_audit.py",
+      "size_bytes": 4081,
+      "relative_path": "r6314_jsl_rc_audit.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "run.py",
+      "size_bytes": 4487,
+      "relative_path": "run.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261201_1532_research.json",
+      "size_bytes": 162455,
+      "relative_path": "20261201_1532_research.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261130_2053_risk_review(1).json",
+      "size_bytes": 6142,
+      "relative_path": "20261130_2053_risk_review(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261130_2053_risk_review.json",
+      "size_bytes": 6142,
+      "relative_path": "20261130_2053_risk_review.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261130_1914_research.json",
+      "size_bytes": 138583,
+      "relative_path": "20261130_1914_research.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "TESTS.txt",
+      "size_bytes": 1901,
+      "relative_path": "TESTS.txt",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "REPLAY_METRICS.json",
+      "size_bytes": 39627,
+      "relative_path": "REPLAY_METRICS.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6312.py",
+      "size_bytes": 15775,
+      "relative_path": "r6312.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README(1).md",
+      "size_bytes": 4573,
+      "relative_path": "README(1).md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R6312_JFL_GC_Shadow.zip",
+      "size_bytes": 354214,
+      "relative_path": "R6312_JFL_GC_Shadow.zip",
+      "status": "raw_byte_materialization_denied"
+    },
+    {
+      "name": "20261129_2213_sensitivity.json",
+      "size_bytes": 166059,
+      "relative_path": "20261129_2213_sensitivity.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261129_2159_sensitivity.json",
+      "size_bytes": 248499,
+      "relative_path": "20261129_2159_sensitivity.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261129_1915_sensitivity.json",
+      "size_bytes": 297709,
+      "relative_path": "20261129_1915_sensitivity.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261129_pm_research.json",
+      "size_bytes": 314585,
+      "relative_path": "20261129_pm_research.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261129_jfl_research.json",
+      "size_bytes": 377186,
+      "relative_path": "20261129_jfl_research.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "joint_link.py",
+      "size_bytes": 5419,
+      "relative_path": "joint_link.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "REPLAY.json",
+      "size_bytes": 120433,
+      "relative_path": "REPLAY.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R6311_JFL_Shadow.zip",
+      "size_bytes": 608735,
+      "relative_path": "R6311_JFL_Shadow.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261128_evening_research(1).json",
+      "size_bytes": 200267,
+      "relative_path": "20261128_evening_research(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261128_evening_research.json",
+      "size_bytes": 200267,
+      "relative_path": "20261128_evening_research.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "nov28_research_snapshot(1).json",
+      "size_bytes": 2869986,
+      "relative_path": "nov28_research_snapshot(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "nov28_research_snapshot.json",
+      "size_bytes": 2869986,
+      "relative_path": "nov28_research_snapshot.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "AIC_PREMATCH_20261128_PILOT.json",
+      "size_bytes": 44593,
+      "relative_path": "AIC_PREMATCH_20261128_PILOT.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "test_results.txt",
+      "size_bytes": 4741,
+      "relative_path": "test_results.txt",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "DEV_METRICS_R6310.json",
+      "size_bytes": 270236,
+      "relative_path": "DEV_METRICS_R6310.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "AIC_RETROSPECTIVE_EXCERPTS.json",
+      "size_bytes": 5868,
+      "relative_path": "AIC_RETROSPECTIVE_EXCERPTS.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6310_shadow.py",
+      "size_bytes": 13533,
+      "relative_path": "r6310_shadow.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R6310_NOV28_Shadow.zip",
+      "size_bytes": 887879,
+      "relative_path": "R6310_NOV28_Shadow.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261127_r639_shadow_freeze(1).json",
+      "size_bytes": 1497406,
+      "relative_path": "20261127_r639_shadow_freeze(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261127_r639_shadow_freeze.json",
+      "size_bytes": 1497406,
+      "relative_path": "20261127_r639_shadow_freeze.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "replay_results_r639.txt",
+      "size_bytes": 1746,
+      "relative_path": "replay_results_r639.txt",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r639_shadow.py",
+      "size_bytes": 8403,
+      "relative_path": "r639_shadow.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R639_NOV27_Shadow.zip",
+      "size_bytes": 1663758,
+      "relative_path": "R639_NOV27_Shadow.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261126_evening_freeze(1).json",
+      "size_bytes": 1269129,
+      "relative_path": "20261126_evening_freeze(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261126_evening_freeze.json",
+      "size_bytes": 1269129,
+      "relative_path": "20261126_evening_freeze.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261126_r638_freeze(1).json",
+      "size_bytes": 2176477,
+      "relative_path": "20261126_r638_freeze(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261126_r638_freeze.json",
+      "size_bytes": 2176477,
+      "relative_path": "20261126_r638_freeze.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "DEV_METRICS(1).json",
+      "size_bytes": 20059,
+      "relative_path": "DEV_METRICS(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "DEV_METRICS.json",
+      "size_bytes": 20059,
+      "relative_path": "DEV_METRICS.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R638_NOV26_Shadow.zip",
+      "size_bytes": 23401,
+      "relative_path": "R638_NOV26_Shadow.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261125_market_proxy_freeze(1).json",
+      "size_bytes": 465925,
+      "relative_path": "20261125_market_proxy_freeze(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261125_market_proxy_freeze.json",
+      "size_bytes": 465925,
+      "relative_path": "20261125_market_proxy_freeze.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R637_NOV25_Shadow.zip",
+      "size_bytes": 13227,
+      "relative_path": "R637_NOV25_Shadow.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261124_竞彩11场研究概率快照(1).json",
+      "size_bytes": 156154,
+      "relative_path": "20261124_竞彩11场研究概率快照(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261124_竞彩11场研究概率快照.json",
+      "size_bytes": 156154,
+      "relative_path": "20261124_竞彩11场研究概率快照.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "DEV_20261123_PUBLISHED_ODDS_PROXY.json",
+      "size_bytes": 18474,
+      "relative_path": "R636_20261124盘口与选择风险/DEV_20261123_PUBLISHED_ODDS_PROXY.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_R636_NOV24_SELECTION_RISK.md",
+      "size_bytes": 4799,
+      "relative_path": "R636_20261124盘口与选择风险/README_R636_NOV24_SELECTION_RISK.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "test_selection_risk_r636_20261124.py",
+      "size_bytes": 5935,
+      "relative_path": "R636_20261124盘口与选择风险/test_selection_risk_r636_20261124.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "replay_nov23_published_r636.py",
+      "size_bytes": 4730,
+      "relative_path": "R636_20261124盘口与选择风险/replay_nov23_published_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "selection_risk_r636_20261124.py",
+      "size_bytes": 11884,
+      "relative_path": "R636_20261124盘口与选择风险/selection_risk_r636_20261124.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R636_20261123_诱盘冷盘盘口审查研究包.zip",
+      "size_bytes": 12650,
+      "relative_path": "R636_20261123_诱盘冷盘盘口审查研究包.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "DEV_20261122_ODDS_16_FAIL_CLOSED.json",
+      "size_bytes": 7216,
+      "relative_path": "R636_20261123盘口诱盘冷盘研究/DEV_20261122_ODDS_16_FAIL_CLOSED.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R636_20261123_诱盘冷盘盘口审查研究包.zip",
+      "size_bytes": 12650,
+      "relative_path": "R636_20261123盘口诱盘冷盘研究/R636_20261123_诱盘冷盘盘口审查研究包.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_R636_MARKET_TRAP_COLD_20261123.md",
+      "size_bytes": 5258,
+      "relative_path": "R636_20261123盘口诱盘冷盘研究/README_R636_MARKET_TRAP_COLD_20261123.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "test_market_trap_cold_watch_r636.py",
+      "size_bytes": 4717,
+      "relative_path": "R636_20261123盘口诱盘冷盘研究/test_market_trap_cold_watch_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "test_market_trap_integration_r636.py",
+      "size_bytes": 1154,
+      "relative_path": "R636_20261123盘口诱盘冷盘研究/test_market_trap_integration_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "market_trap_cold_watch_r636.py",
+      "size_bytes": 11572,
+      "relative_path": "R636_20261123盘口诱盘冷盘研究/market_trap_cold_watch_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "market_trap_integration_r636.py",
+      "size_bytes": 1885,
+      "relative_path": "R636_20261123盘口诱盘冷盘研究/market_trap_integration_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R636_20261123_比分尾部_双球差半全场研究补丁.zip",
+      "size_bytes": 27577,
+      "relative_path": "R636_20261123_比分尾部_双球差半全场研究补丁.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R636_20261123_比分尾部_双球差半全场研究补丁.zip",
+      "size_bytes": 27577,
+      "relative_path": "R636_20261123研究补丁/R636_20261123_比分尾部_双球差半全场研究补丁.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "DEV_20261122_CONCLUSION.json",
+      "size_bytes": 1163,
+      "relative_path": "R636_20261123研究补丁/DEV_20261122_CONCLUSION.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "DEV_20261122_FROZEN_REPLAY.json",
+      "size_bytes": 6979,
+      "relative_path": "R636_20261123研究补丁/DEV_20261122_FROZEN_REPLAY.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_R636_NOV23_JOINT_TAIL_HTFT.md",
+      "size_bytes": 7257,
+      "relative_path": "R636_20261123研究补丁/README_R636_NOV23_JOINT_TAIL_HTFT.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "test_htft_margin2_timeseg_shadow_r636.py",
+      "size_bytes": 4167,
+      "relative_path": "R636_20261123研究补丁/test_htft_margin2_timeseg_shadow_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "test_htft_regime_watch_r636.py",
+      "size_bytes": 1852,
+      "relative_path": "R636_20261123研究补丁/test_htft_regime_watch_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "test_benchmark_joint_tail_shadow_r636.py",
+      "size_bytes": 1755,
+      "relative_path": "R636_20261123研究补丁/test_benchmark_joint_tail_shadow_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "test_joint_tail_calibration_shadow_r636.py",
+      "size_bytes": 4981,
+      "relative_path": "R636_20261123研究补丁/test_joint_tail_calibration_shadow_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "replay_nov22_development_r636.py",
+      "size_bytes": 7057,
+      "relative_path": "R636_20261123研究补丁/replay_nov22_development_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "htft_margin2_timeseg_shadow_r636.py",
+      "size_bytes": 11794,
+      "relative_path": "R636_20261123研究补丁/htft_margin2_timeseg_shadow_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "htft_regime_watch_r636.py",
+      "size_bytes": 4395,
+      "relative_path": "R636_20261123研究补丁/htft_regime_watch_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "joint_tail_calibration_shadow_r636.py",
+      "size_bytes": 12935,
+      "relative_path": "R636_20261123研究补丁/joint_tail_calibration_shadow_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "benchmark_joint_tail_shadow_r636.py",
+      "size_bytes": 5901,
+      "relative_path": "R636_20261123研究补丁/benchmark_joint_tail_shadow_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261122_竞彩足球16场逐场复盘报告.md",
+      "size_bytes": 4415,
+      "relative_path": "20261122_竞彩足球16场逐场复盘报告.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261122_16场冻结预测_真实赛果完整复盘(1).json",
+      "size_bytes": 29514,
+      "relative_path": "20261122_16场冻结预测_真实赛果完整复盘(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261122_16场冻结预测_真实赛果完整复盘.json",
+      "size_bytes": 29514,
+      "relative_path": "20261122_16场冻结预测_真实赛果完整复盘.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261122_竞彩足球16场赛前联合概率影子模型_未认证(1).json",
+      "size_bytes": 150772,
+      "relative_path": "20261122_竞彩足球16场赛前联合概率影子模型_未认证(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261122_竞彩足球16场赛前联合概率影子模型_未认证.json",
+      "size_bytes": 150772,
+      "relative_path": "20261122_竞彩足球16场赛前联合概率影子模型_未认证.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R636_20261122_半全场_让球_进球数审查修复包.zip",
+      "size_bytes": 17191,
+      "relative_path": "R636_20261122_半全场_让球_进球数审查修复包.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "DEV_NOV21_EXPOSURE_SUMMARY_20261122.json",
+      "size_bytes": 3139,
+      "relative_path": "R636_20261122审查研究/DEV_NOV21_EXPOSURE_SUMMARY_20261122.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_R636_EXPOSURE_GUARDS_20261122.md",
+      "size_bytes": 6070,
+      "relative_path": "R636_20261122审查研究/README_R636_EXPOSURE_GUARDS_20261122.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R636_20261122_半全场_让球_进球数审查修复包.zip",
+      "size_bytes": 17191,
+      "relative_path": "R636_20261122审查研究/R636_20261122_半全场_让球_进球数审查修复包.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "test_replay_nov21_exposure_diagnostics_r636.py",
+      "size_bytes": 3080,
+      "relative_path": "R636_20261122审查研究/test_replay_nov21_exposure_diagnostics_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "replay_nov21_exposure_diagnostics_r636.py",
+      "size_bytes": 7939,
+      "relative_path": "R636_20261122审查研究/replay_nov21_exposure_diagnostics_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r636_exposure_guards_20261122.py",
+      "size_bytes": 13762,
+      "relative_path": "R636_20261122审查研究/r636_exposure_guards_20261122.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "test_r636_exposure_guards_20261122.py",
+      "size_bytes": 8209,
+      "relative_path": "R636_20261122审查研究/test_r636_exposure_guards_20261122.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261121_18场赛前冻结_vs_真实赛果复盘(1).json",
+      "size_bytes": 28542,
+      "relative_path": "20261121_18场赛前冻结_vs_真实赛果复盘(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261121_18场赛前冻结_vs_真实赛果复盘.json",
+      "size_bytes": 28542,
+      "relative_path": "20261121_18场赛前冻结_vs_真实赛果复盘.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261121_18场逐场命中明细.csv",
+      "size_bytes": 2518,
+      "relative_path": "20261121_18场逐场命中明细.csv",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261121_竞彩足球18场赛前市场模型研究冻结(1).json",
+      "size_bytes": 185468,
+      "relative_path": "20261121_竞彩足球18场赛前市场模型研究冻结(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261121_竞彩足球18场赛前市场模型研究冻结.json",
+      "size_bytes": 185468,
+      "relative_path": "20261121_竞彩足球18场赛前市场模型研究冻结.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R636_20261121_竞彩赛前审查修复研究包.zip",
+      "size_bytes": 15050,
+      "relative_path": "R636_20261121_竞彩赛前审查修复研究包.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "RETROSPECTIVE_DEVELOPMENT_AUDIT_20261121.json",
+      "size_bytes": 2536,
+      "relative_path": "R636_20261121研究补丁/RETROSPECTIVE_DEVELOPMENT_AUDIT_20261121.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "test_matchday_publish_gate_r636.py",
+      "size_bytes": 9318,
+      "relative_path": "R636_20261121研究补丁/test_matchday_publish_gate_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "matchday_publish_gate_r636.py",
+      "size_bytes": 18281,
+      "relative_path": "R636_20261121研究补丁/matchday_publish_gate_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R636_20261121_竞彩赛前审查修复研究包.zip",
+      "size_bytes": 15050,
+      "relative_path": "R636_20261121研究补丁/R636_20261121_竞彩赛前审查修复研究包.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_R636_MATCHDAY_AUDIT_20261121.md",
+      "size_bytes": 4856,
+      "relative_path": "R636_20261121研究补丁/README_R636_MATCHDAY_AUDIT_20261121.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "DEV_ONLY_CASEBOOK_20261120_8.json",
+      "size_bytes": 3174,
+      "relative_path": "R636_20261121研究补丁/DEV_ONLY_CASEBOOK_20261120_8.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "replay_published_dev_20261121.py",
+      "size_bytes": 2622,
+      "relative_path": "R636_20261121研究补丁/replay_published_dev_20261121.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "ARCHIVE_MASS_BRIDGE_41_20261120.json",
+      "size_bytes": 7099,
+      "relative_path": "ARCHIVE_MASS_BRIDGE_41_20261120.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "RETROSPECTIVE_9_SENSITIVITY_20261120.json",
+      "size_bytes": 16084,
+      "relative_path": "RETROSPECTIVE_9_SENSITIVITY_20261120.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "HTFT_六时段真实冻结样本验证_20261120.md",
+      "size_bytes": 5053,
+      "relative_path": "HTFT_六时段真实冻结样本验证_20261120.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "match_state_events_r6318.py",
+      "size_bytes": 8803,
+      "relative_path": "match_state_events_r6318.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "VALIDATION_R6318_20261118.json",
+      "size_bytes": 15372,
+      "relative_path": "VALIDATION_R6318_20261118.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README.md",
+      "size_bytes": 9566,
+      "relative_path": "README.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "足球模型_Shadow_R6318_比赛状态与换人时间验证_20261118.zip",
+      "size_bytes": 55303,
+      "relative_path": "足球模型_Shadow_R6318_比赛状态与换人时间验证_20261118.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "HTFT_HISTORY_20261118.json",
+      "size_bytes": 3083,
+      "relative_path": "HTFT_HISTORY_20261118.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "htft_state_sim_r6317.py",
+      "size_bytes": 14850,
+      "relative_path": "htft_state_sim_r6317.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "足球模型_Shadow_R6317_半全场比赛推演研究验证_20261118.zip",
+      "size_bytes": 37491,
+      "relative_path": "足球模型_Shadow_R6317_半全场比赛推演研究验证_20261118.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "four_gap_guard_r6316(1).py",
+      "size_bytes": 12492,
+      "relative_path": "four_gap_guard_r6316(1).py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "four_gap_guard_r6316.py",
+      "size_bytes": 12492,
+      "relative_path": "four_gap_guard_r6316.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "足球模型_Shadow_R6316_四项整改_20261118.zip",
+      "size_bytes": 24250,
+      "relative_path": "足球模型_Shadow_R6316_四项整改_20261118.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "足球模型_R6315_13因素研究复核包_20261117.zip",
+      "size_bytes": 19523,
+      "relative_path": "足球模型_R6315_13因素研究复核包_20261117.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "五大联赛13因素_验证报告_20261117.md",
+      "size_bytes": 6753,
+      "relative_path": "五大联赛13因素_验证报告_20261117.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6315_shard_05.json",
+      "size_bytes": 1155,
+      "relative_path": "_soccerModel_github_stage_20261117/r6315_shard_05.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6315_shard_04.json",
+      "size_bytes": 3907,
+      "relative_path": "_soccerModel_github_stage_20261117/r6315_shard_04.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6315_shard_02.json",
+      "size_bytes": 5106,
+      "relative_path": "_soccerModel_github_stage_20261117/r6315_shard_02.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6315_shard_03.json",
+      "size_bytes": 8933,
+      "relative_path": "_soccerModel_github_stage_20261117/r6315_shard_03.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6315_shard_01.json",
+      "size_bytes": 2462,
+      "relative_path": "_soccerModel_github_stage_20261117/r6315_shard_01.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6315_shard_00.json",
+      "size_bytes": 8928,
+      "relative_path": "_soccerModel_github_stage_20261117/r6315_shard_00.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "竞彩261117_R6314_十场赛前研究快照_非Production(1).json",
+      "size_bytes": 139357,
+      "relative_path": "竞彩261117_R6314_十场赛前研究快照_非Production(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "竞彩261117_R6314_十场赛前研究快照_非Production.json",
+      "size_bytes": 139357,
+      "relative_path": "竞彩261117_R6314_十场赛前研究快照_非Production.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_14_20261117_五模块校准_真实历史留出验证(1).zip",
+      "size_bytes": 297567,
+      "relative_path": "M79_Shadow_R6_3_14_20261117_五模块校准_真实历史留出验证(1).zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_14_20261117_五模块校准_真实历史留出验证.zip",
+      "size_bytes": 297567,
+      "relative_path": "M79_Shadow_R6_3_14_20261117_五模块校准_真实历史留出验证.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6314_part_04.json",
+      "size_bytes": 15134,
+      "relative_path": "_soccerModel_github_stage_20261117/r6314_part_04.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6314_part_05.json",
+      "size_bytes": 2127,
+      "relative_path": "_soccerModel_github_stage_20261117/r6314_part_05.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6314_part_00.json",
+      "size_bytes": 14492,
+      "relative_path": "_soccerModel_github_stage_20261117/r6314_part_00.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6314_part_03.json",
+      "size_bytes": 1813,
+      "relative_path": "_soccerModel_github_stage_20261117/r6314_part_03.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6314_part_02.json",
+      "size_bytes": 9495,
+      "relative_path": "_soccerModel_github_stage_20261117/r6314_part_02.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6314_part_01.json",
+      "size_bytes": 17159,
+      "relative_path": "_soccerModel_github_stage_20261117/r6314_part_01.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "HISTORIC_AUDIT_46_MATCH_DETAILS.csv",
+      "size_bytes": 7467,
+      "relative_path": "HISTORIC_AUDIT_46_MATCH_DETAILS.csv",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "R6313_20261112至16_46场历史复盘与完整审计.zip",
+      "size_bytes": 17108,
+      "relative_path": "R6313_20261112至16_46场历史复盘与完整审计.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "historic_20261117_shard_01.json",
+      "size_bytes": 53764,
+      "relative_path": "_soccerModel_github_stage_20261117/historic_20261117_shard_01.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "historic_20261117_shard_02.json",
+      "size_bytes": 9745,
+      "relative_path": "_soccerModel_github_stage_20261117/historic_20261117_shard_02.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "historic_20261117_shard_00.json",
+      "size_bytes": 35017,
+      "relative_path": "_soccerModel_github_stage_20261117/historic_20261117_shard_00.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_13_20261117_GitHub模块对比_半全场_赔率去水_进球比分优化.zip",
+      "size_bytes": 273363,
+      "relative_path": "M79_Shadow_R6_3_13_20261117_GitHub模块对比_半全场_赔率去水_进球比分优化.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6313_shard_03.json",
+      "size_bytes": 17421,
+      "relative_path": "_soccerModel_github_stage_20261117/r6313_shard_03.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6313_shard_02.json",
+      "size_bytes": 10899,
+      "relative_path": "_soccerModel_github_stage_20261117/r6313_shard_02.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6313_shard_01.json",
+      "size_bytes": 23412,
+      "relative_path": "_soccerModel_github_stage_20261117/r6313_shard_01.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "r6313_shard_00.json",
+      "size_bytes": 21970,
+      "relative_path": "_soccerModel_github_stage_20261117/r6313_shard_00.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_21.json",
+      "size_bytes": 36807,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_21.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_19.json",
+      "size_bytes": 42460,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_19.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_20.json",
+      "size_bytes": 35141,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_20.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_18.json",
+      "size_bytes": 40679,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_18.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_17.json",
+      "size_bytes": 24042,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_17.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_16.json",
+      "size_bytes": 22362,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_16.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_14.json",
+      "size_bytes": 34478,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_14.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_15.json",
+      "size_bytes": 23464,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_15.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_13.json",
+      "size_bytes": 42329,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_13.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_12.json",
+      "size_bytes": 42247,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_12.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_08.json",
+      "size_bytes": 45838,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_08.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_10.json",
+      "size_bytes": 42455,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_10.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_09.json",
+      "size_bytes": 33267,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_09.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_11.json",
+      "size_bytes": 34001,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_11.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_06.json",
+      "size_bytes": 24866,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_06.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_07.json",
+      "size_bytes": 27178,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_07.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_05.json",
+      "size_bytes": 41264,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_05.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_04.json",
+      "size_bytes": 42210,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_04.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_00.json",
+      "size_bytes": 42093,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_00.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_03.json",
+      "size_bytes": 42058,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_03.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_02.json",
+      "size_bytes": 37886,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_02.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "stage1_shard_01.json",
+      "size_bytes": 34328,
+      "relative_path": "_soccerModel_github_stage_20261117/stage1_shard_01.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "shard_00.json",
+      "size_bytes": 7941,
+      "relative_path": "_soccerModel_github_stage_20261117/shard_00.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_12_20261117_竞彩让球_总进球_比分联合矩阵修复(1).zip",
+      "size_bytes": 244779,
+      "relative_path": "M79_Shadow_R6_3_12_20261117_竞彩让球_总进球_比分联合矩阵修复(1).zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_12_20261117_竞彩让球_总进球_比分联合矩阵修复.zip",
+      "size_bytes": 244779,
+      "relative_path": "M79_Shadow_R6_3_12_20261117_竞彩让球_总进球_比分联合矩阵修复.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_11_20261115_正向优化_比分家族_阵容审查_前向验证(1).zip",
+      "size_bytes": 204751,
+      "relative_path": "M79_Shadow_R6_3_11_20261115_正向优化_比分家族_阵容审查_前向验证(1).zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_11_20261115_正向优化_比分家族_阵容审查_前向验证.zip",
+      "size_bytes": 204751,
+      "relative_path": "M79_Shadow_R6_3_11_20261115_正向优化_比分家族_阵容审查_前向验证.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_10_20261114_竞彩让平比分双尾风控升级(1).zip",
+      "size_bytes": 174368,
+      "relative_path": "M79_Shadow_R6_3_10_20261114_竞彩让平比分双尾风控升级(1).zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_10_20261114_竞彩让平比分双尾风控升级.zip",
+      "size_bytes": 174368,
+      "relative_path": "M79_Shadow_R6_3_10_20261114_竞彩让平比分双尾风控升级.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_9_20261113_竞彩让平保护与伤停联合升级(1).zip",
+      "size_bytes": 145870,
+      "relative_path": "M79_Shadow_R6_3_9_20261113_竞彩让平保护与伤停联合升级(1).zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_9_20261113_竞彩让平保护与伤停联合升级.zip",
+      "size_bytes": 145870,
+      "relative_path": "M79_Shadow_R6_3_9_20261113_竞彩让平保护与伤停联合升级.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_8_20261112_六场复盘研究补丁(1).zip",
+      "size_bytes": 119067,
+      "relative_path": "M79_Shadow_R6_3_8_20261112_六场复盘研究补丁(1).zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_8_20261112_六场复盘研究补丁.zip",
+      "size_bytes": 119067,
+      "relative_path": "M79_Shadow_R6_3_8_20261112_六场复盘研究补丁.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261107_market_reconstruction_scored(1).json",
+      "size_bytes": 53150,
+      "relative_path": "20261107_market_reconstruction_scored(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261107_market_reconstruction_scored.json",
+      "size_bytes": 53150,
+      "relative_path": "20261107_market_reconstruction_scored.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "20261107_R637_29场历史回放报告.md",
+      "size_bytes": 8203,
+      "relative_path": "20261107_R637_29场历史回放报告.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_7_20261109_对称风险门阵容功能与比分让球联合校验(1).zip",
+      "size_bytes": 104165,
+      "relative_path": "M79_Shadow_R6_3_7_20261109_对称风险门阵容功能与比分让球联合校验(1).zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_7_ARCHIVE_SHA256.txt",
+      "size_bytes": 152,
+      "relative_path": "M79_Shadow_R6_3_7_ARCHIVE_SHA256.txt",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "MANIFEST_R637_20261109.json",
+      "size_bytes": 9151,
+      "relative_path": "MANIFEST_R637_20261109.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "shadow_r636_compat_R637.py",
+      "size_bytes": 22686,
+      "relative_path": "shadow_r636_compat_R637.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "run_r637.py",
+      "size_bytes": 640,
+      "relative_path": "run_r637.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "test_shadow_r637.py",
+      "size_bytes": 9679,
+      "relative_path": "test_shadow_r637.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "RECAP_25_AUDIT_R637.json",
+      "size_bytes": 9937,
+      "relative_path": "RECAP_25_AUDIT_R637.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "shadow_r637.py",
+      "size_bytes": 25528,
+      "relative_path": "shadow_r637.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "RECAP_25_INPUT_CONVERSATION_ONLY.json",
+      "size_bytes": 10310,
+      "relative_path": "RECAP_25_INPUT_CONVERSATION_ONLY.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "TEST_RESULTS_R637_20261109.txt",
+      "size_bytes": 394,
+      "relative_path": "TEST_RESULTS_R637_20261109.txt",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "policy_shadow_r637_20261109.json",
+      "size_bytes": 4561,
+      "relative_path": "policy_shadow_r637_20261109.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "CHANGELOG_R637_20261109.md",
+      "size_bytes": 1443,
+      "relative_path": "CHANGELOG_R637_20261109.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_SHADOW_R637_20261109.md",
+      "size_bytes": 6885,
+      "relative_path": "README_SHADOW_R637_20261109.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_7_20261109_对称风险门阵容功能与比分让球联合校验.zip",
+      "size_bytes": 104165,
+      "relative_path": "M79_Shadow_R6_3_7_20261109_对称风险门阵容功能与比分让球联合校验.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_6_20261108_保护尾部比分让球联合审计(1).zip",
+      "size_bytes": 72824,
+      "relative_path": "M79_Shadow_R6_3_6_20261108_保护尾部比分让球联合审计(1).zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "test_shadow_r636.py",
+      "size_bytes": 10350,
+      "relative_path": "test_shadow_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "run_r636.py",
+      "size_bytes": 693,
+      "relative_path": "run_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "shadow_r636.py",
+      "size_bytes": 22473,
+      "relative_path": "shadow_r636.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "MANIFEST_R636_20261108.json",
+      "size_bytes": 2827,
+      "relative_path": "MANIFEST_R636_20261108.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "CHANGELOG_R636_20261108.md",
+      "size_bytes": 1321,
+      "relative_path": "CHANGELOG_R636_20261108.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "RECAP_14_AUDIT_OUTPUT.json",
+      "size_bytes": 8449,
+      "relative_path": "RECAP_14_AUDIT_OUTPUT.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "TEST_RESULTS_R636_20261108.txt",
+      "size_bytes": 717,
+      "relative_path": "TEST_RESULTS_R636_20261108.txt",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "policy_shadow_r636_20261108.json",
+      "size_bytes": 3398,
+      "relative_path": "policy_shadow_r636_20261108.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_SHADOW_R636_20261108.md",
+      "size_bytes": 5747,
+      "relative_path": "README_SHADOW_R636_20261108.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_6_20261108_保护尾部比分让球联合审计.zip",
+      "size_bytes": 72824,
+      "relative_path": "M79_Shadow_R6_3_6_20261108_保护尾部比分让球联合审计.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_5_20261106_主场热门风险动态保护尾部联合校验(1).zip",
+      "size_bytes": 128534,
+      "relative_path": "M79_Shadow_R6_3_5_20261106_主场热门风险动态保护尾部联合校验(1).zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "MANIFEST_R635_20261106.json",
+      "size_bytes": 4200,
+      "relative_path": "MANIFEST_R635_20261106.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "RECAP_13_DYNAMIC_PROTECTION_AUDIT.json",
+      "size_bytes": 4334,
+      "relative_path": "RECAP_13_DYNAMIC_PROTECTION_AUDIT.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "CHANGELOG_R635_20261106.md",
+      "size_bytes": 908,
+      "relative_path": "CHANGELOG_R635_20261106.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_SHADOW_R635_20261106.md",
+      "size_bytes": 6680,
+      "relative_path": "README_SHADOW_R635_20261106.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "TEST_RESULTS_R635_20261106.txt",
+      "size_bytes": 436,
+      "relative_path": "TEST_RESULTS_R635_20261106.txt",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "policy_shadow_r635_20261106.json",
+      "size_bytes": 4031,
+      "relative_path": "policy_shadow_r635_20261106.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_5_20261106_主场热门风险动态保护尾部联合校验.zip",
+      "size_bytes": 128534,
+      "relative_path": "M79_Shadow_R6_3_5_20261106_主场热门风险动态保护尾部联合校验.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_4_20261104_战意与可用人员实力评估(1).zip",
+      "size_bytes": 36901,
+      "relative_path": "M79_Shadow_R6_3_4_20261104_战意与可用人员实力评估(1).zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "TEST_RESULTS_251_R634.txt",
+      "size_bytes": 340,
+      "relative_path": "TEST_RESULTS_251_R634.txt",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_SHADOW_R634_20261104.md",
+      "size_bytes": 7805,
+      "relative_path": "README_SHADOW_R634_20261104.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "AUDIT_DEV41_R634_20261104.json",
+      "size_bytes": 16563,
+      "relative_path": "AUDIT_DEV41_R634_20261104.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_4_20261104_战意与可用人员实力评估.zip",
+      "size_bytes": 36901,
+      "relative_path": "M79_Shadow_R6_3_4_20261104_战意与可用人员实力评估.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "policy_shadow_r634_20261104.json",
+      "size_bytes": 3360,
+      "relative_path": "policy_shadow_r634_20261104.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_3_20261104_单挑准确率覆盖率平衡实验(1).zip",
+      "size_bytes": 22911,
+      "relative_path": "M79_Shadow_R6_3_3_20261104_单挑准确率覆盖率平衡实验(1).zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "TEST_RESULTS_SELECTION_R633_20261104.txt",
+      "size_bytes": 340,
+      "relative_path": "TEST_RESULTS_SELECTION_R633_20261104.txt",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "paired_dev41_selection_R633_20261104.json",
+      "size_bytes": 59326,
+      "relative_path": "paired_dev41_selection_R633_20261104.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "policy_shadow_selection_r633_20261104.json",
+      "size_bytes": 3279,
+      "relative_path": "policy_shadow_selection_r633_20261104.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_SHADOW_SELECTION_R633_20261104.md",
+      "size_bytes": 6863,
+      "relative_path": "README_SHADOW_SELECTION_R633_20261104.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_3_20261104_单挑准确率覆盖率平衡实验.zip",
+      "size_bytes": 22911,
+      "relative_path": "M79_Shadow_R6_3_3_20261104_单挑准确率覆盖率平衡实验.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_2_20261104_赛后审计与尾部状态隔离补丁(1).zip",
+      "size_bytes": 27780,
+      "relative_path": "M79_Shadow_R6_3_2_20261104_赛后审计与尾部状态隔离补丁(1).zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "TEST_RESULTS_R6_3_2_20261104.txt",
+      "size_bytes": 1149,
+      "relative_path": "TEST_RESULTS_R6_3_2_20261104.txt",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "policy_shadow_r6_3_2_20261104.json",
+      "size_bytes": 4887,
+      "relative_path": "policy_shadow_r6_3_2_20261104.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "audit_20261103_recomputed_R6_3_2.json",
+      "size_bytes": 637,
+      "relative_path": "audit_20261103_recomputed_R6_3_2.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_SHADOW_R6_3_2_20261104.md",
+      "size_bytes": 3949,
+      "relative_path": "README_SHADOW_R6_3_2_20261104.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_2_20261104_赛后审计与尾部状态隔离补丁.zip",
+      "size_bytes": 27780,
+      "relative_path": "M79_Shadow_R6_3_2_20261104_赛后审计与尾部状态隔离补丁.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "SHA256_FROZEN_PRODUCTION_R6_3_1.json",
+      "size_bytes": 1909,
+      "relative_path": "SHA256_FROZEN_PRODUCTION_R6_3_1.json",
+      "status": "reconstructed_reference_not_original_bytes"
+    },
+    {
+      "name": "policy_shadow_r6_3_1_20261103.json",
+      "size_bytes": 2938,
+      "relative_path": "policy_shadow_r6_3_1_20261103.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "audit_20261102_r6_3_1.json",
+      "size_bytes": 7380,
+      "relative_path": "audit_20261102_r6_3_1.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_SHADOW_R6_3_1_20261103.md",
+      "size_bytes": 4124,
+      "relative_path": "README_SHADOW_R6_3_1_20261103.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_1_20261103_让平高尾与保护硬锁升级.zip",
+      "size_bytes": 245873,
+      "relative_path": "M79_Shadow_R6_3_1_20261103_让平高尾与保护硬锁升级.zip",
+      "status": "raw_byte_materialization_denied"
+    },
+    {
+      "name": "20261031_亚盘与多市场抓取_R64实盘接入测试.zip",
+      "size_bytes": 2371139,
+      "relative_path": "20261031_亚盘与多市场抓取_R64实盘接入测试.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_4_penaltyblog_goalmodel_接入与验证_20261031.zip",
+      "size_bytes": 351337,
+      "relative_path": "M79_Shadow_R6_4_penaltyblog_goalmodel_接入与验证_20261031.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "SHA256_FROZEN_PRODUCTION_R6_3.json",
+      "size_bytes": 1918,
+      "relative_path": "SHA256_FROZEN_PRODUCTION_R6_3.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "audit_20261030_r6_3.json",
+      "size_bytes": 10877,
+      "relative_path": "audit_20261030_r6_3.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_SHADOW_R6_3_20261031.md",
+      "size_bytes": 5033,
+      "relative_path": "README_SHADOW_R6_3_20261031.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_3_20261031_让平保护与高尾审计优化.zip",
+      "size_bytes": 227096,
+      "relative_path": "M79_Shadow_R6_3_20261031_让平保护与高尾审计优化.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "oct30_shadow_r6_2.py",
+      "size_bytes": 53115,
+      "relative_path": "oct30_shadow_r6_2.py",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "SHA256_FROZEN_PRODUCTION_R6_2.json",
+      "size_bytes": 1692,
+      "relative_path": "SHA256_FROZEN_PRODUCTION_R6_2.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "policy_shadow_r6_2_20261030.json",
+      "size_bytes": 3842,
+      "relative_path": "policy_shadow_r6_2_20261030.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_SHADOW_R6_2_20261030.md",
+      "size_bytes": 10061,
+      "relative_path": "README_SHADOW_R6_2_20261030.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_2_20261030_六模块研发升级与验证.zip",
+      "size_bytes": 208642,
+      "relative_path": "M79_Shadow_R6_2_20261030_六模块研发升级与验证.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "audit_protection_20261027_r6_1.json",
+      "size_bytes": 14879,
+      "relative_path": "audit_protection_20261027_r6_1.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "audit_protection_20261028_r6_1.json",
+      "size_bytes": 20061,
+      "relative_path": "audit_protection_20261028_r6_1.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_SHADOW_R6_1_20261029.md",
+      "size_bytes": 5901,
+      "relative_path": "README_SHADOW_R6_1_20261029.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_1_20261029_保护覆盖失败审计与验证.zip",
+      "size_bytes": 415983,
+      "relative_path": "M79_Shadow_R6_1_20261029_保护覆盖失败审计与验证.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "audit_20261027_r6(1).json",
+      "size_bytes": 5774,
+      "relative_path": "audit_20261027_r6(1).json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "audit_20261027_r6.json",
+      "size_bytes": 5774,
+      "relative_path": "audit_20261027_r6.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_SHADOW_R6_20261028.md",
+      "size_bytes": 6602,
+      "relative_path": "README_SHADOW_R6_20261028.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R6_20261028_高尾比分盘口优化与测试.zip",
+      "size_bytes": 148206,
+      "relative_path": "M79_Shadow_R6_20261028_高尾比分盘口优化与测试.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_SHADOW_R5_20261027.md",
+      "size_bytes": 6665,
+      "relative_path": "README_SHADOW_R5_20261027.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R5_20261027_研究优化与验证.zip",
+      "size_bytes": 121601,
+      "relative_path": "M79_Shadow_R5_20261027_研究优化与验证.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "README_SHADOW_R4_20261026.md",
+      "size_bytes": 5016,
+      "relative_path": "README_SHADOW_R4_20261026.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_Shadow_R4_20261026_模型调整与回归验证.zip",
+      "size_bytes": 103413,
+      "relative_path": "M79_Shadow_R4_20261026_模型调整与回归验证.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "GS11_RC23_联合约束与分组校准检查_20261022.zip",
+      "size_bytes": 586362,
+      "relative_path": "GS11_RC23_联合约束与分组校准检查_20261022.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_RC23_FSR_GS_研究修订与配对验证_20261021.zip",
+      "size_bytes": 1030109,
+      "relative_path": "M79_RC23_FSR_GS_研究修订与配对验证_20261021.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_20261020_统一分析与赛前冻结_1849.zip",
+      "size_bytes": 1100072,
+      "relative_path": "M79_20261020_统一分析与赛前冻结_1849.zip",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "0ae2229ad36a4a7af15171abeb8a59e0.jpg",
+      "size_bytes": 261548,
+      "relative_path": "0ae2229ad36a4a7af15171abeb8a59e0.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "459ed581b85cacad8481fa938529ab05.jpg",
+      "size_bytes": 225719,
+      "relative_path": "459ed581b85cacad8481fa938529ab05.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M79_20261014_欧赔凯利成交量补充规范.md",
+      "size_bytes": 8300,
+      "relative_path": "M79_20261014_欧赔凯利成交量补充规范.md",
+      "status": "text_reference_uploaded"
+    },
+    {
+      "name": "2026-09-27_三模型复盘_早间版.md",
+      "size_bytes": 13633,
+      "relative_path": "2026-09-27_三模型复盘_早间版.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "2026-09-27_M79.3.6_晚场6场规则参考.md",
+      "size_bytes": 18694,
+      "relative_path": "2026-09-27_M79.3.6_晚场6场规则参考.md",
+      "status": "text_reference_uploaded"
+    },
+    {
+      "name": "2026-09-26_M76_S4_竞彩25场午间参考.md",
+      "size_bytes": 32279,
+      "relative_path": "2026-09-26_M76_S4_竞彩25场午间参考.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "2026-09-25_M76_S4_晚场分析.md",
+      "size_bytes": 19100,
+      "relative_path": "2026-09-25_M76_S4_晚场分析.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "粘贴的 markdown (1)。md",
+      "size_bytes": 18733,
+      "relative_path": "粘贴的 markdown (1)。md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "2026-09-25_三模型最新版规则参考.md",
+      "size_bytes": 22091,
+      "relative_path": "2026-09-25_三模型最新版规则参考.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "2026-09-24_M79.3.6_规则参考_21时.md",
+      "size_bytes": 14324,
+      "relative_path": "2026-09-24_M79.3.6_规则参考_21时.md",
+      "status": "text_reference_uploaded"
+    },
+    {
+      "name": "2026-09-24_竞彩赛前参考.md",
+      "size_bytes": 20643,
+      "relative_path": "2026-09-24_竞彩赛前参考.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "b419cd9d-371b-4970-a545-e3cae6726dab.png",
+      "size_bytes": 26715,
+      "relative_path": "b419cd9d-371b-4970-a545-e3cae6726dab.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "2026-09-23_竞彩早盘参考.md",
+      "size_bytes": 20039,
+      "relative_path": "2026-09-23_竞彩早盘参考.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "81ac482e-9348-44a7-a10a-6736611b7a80.jpg",
+      "size_bytes": 207507,
+      "relative_path": "81ac482e-9348-44a7-a10a-6736611b7a80.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "5c49fc07-92a8-4688-adaf-8af7fe2bd3fb.jpg",
+      "size_bytes": 468409,
+      "relative_path": "5c49fc07-92a8-4688-adaf-8af7fe2bd3fb.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "41db12ae-f4af-4384-8952-242cebdee6e4.jpg",
+      "size_bytes": 238606,
+      "relative_path": "41db12ae-f4af-4384-8952-242cebdee6e4.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "2026-09-09_football_reference.md",
+      "size_bytes": 25642,
+      "relative_path": "2026-09-09_football_reference.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "7ac744c4-73db-48cd-9d9c-bfb74fab75ad.jpg",
+      "size_bytes": 235342,
+      "relative_path": "7ac744c4-73db-48cd-9d9c-bfb74fab75ad.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "4f4524b4-d1f1-4e68-a168-49ecb1edfda1.jpg",
+      "size_bytes": 286275,
+      "relative_path": "4f4524b4-d1f1-4e68-a168-49ecb1edfda1.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "2b235925-306a-4eef-91c8-42ee0615bd23.jpg",
+      "size_bytes": 203741,
+      "relative_path": "2b235925-306a-4eef-91c8-42ee0615bd23.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "6a421070-4a52-45b0-8fc5-e8437f2e6f1d.jpg",
+      "size_bytes": 217627,
+      "relative_path": "6a421070-4a52-45b0-8fc5-e8437f2e6f1d.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "b8faf945-6254-4d5a-8b5d-9418d1afc80a.jpg",
+      "size_bytes": 183343,
+      "relative_path": "b8faf945-6254-4d5a-8b5d-9418d1afc80a.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "090e68e4-bc27-4cff-8abf-9a0acc7ef4e4.jpg",
+      "size_bytes": 186001,
+      "relative_path": "090e68e4-bc27-4cff-8abf-9a0acc7ef4e4.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "18188f0b-449f-418d-a52e-f6cabcc38b40.jpg",
+      "size_bytes": 192277,
+      "relative_path": "18188f0b-449f-418d-a52e-f6cabcc38b40.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "8f3de38e-3bbd-4441-9a0e-cd761a2b817c.jpg",
+      "size_bytes": 174827,
+      "relative_path": "8f3de38e-3bbd-4441-9a0e-cd761a2b817c.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "b9d2a950-3fba-4fde-bbfe-10cde05f147a.jpg",
+      "size_bytes": 182390,
+      "relative_path": "b9d2a950-3fba-4fde-bbfe-10cde05f147a.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "4050c2d3-7b82-4b15-a897-e41489ccaaf8.jpg",
+      "size_bytes": 182390,
+      "relative_path": "4050c2d3-7b82-4b15-a897-e41489ccaaf8.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "a4d1cc7f-5602-413f-afc2-8eb2d73d362c.jpg",
+      "size_bytes": 178750,
+      "relative_path": "a4d1cc7f-5602-413f-afc2-8eb2d73d362c.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "9a95dcc9-14fa-48aa-9481-4d489e0f8007.jpg",
+      "size_bytes": 179406,
+      "relative_path": "9a95dcc9-14fa-48aa-9481-4d489e0f8007.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "ffcc0ecc-c703-4a11-aeda-16a44c30674b.jpg",
+      "size_bytes": 207067,
+      "relative_path": "ffcc0ecc-c703-4a11-aeda-16a44c30674b.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "ab265266-1206-49b2-926b-6bbeb4fc736c.jpg",
+      "size_bytes": 217790,
+      "relative_path": "ab265266-1206-49b2-926b-6bbeb4fc736c.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "f435754e-0ecd-4bf0-a742-18ff129f5fd6.jpg",
+      "size_bytes": 155210,
+      "relative_path": "f435754e-0ecd-4bf0-a742-18ff129f5fd6.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "2abebbee-80b6-43dc-a75c-b6bc3b37c31d.jpg",
+      "size_bytes": 144533,
+      "relative_path": "2abebbee-80b6-43dc-a75c-b6bc3b37c31d.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "f0ff2d35-c5f3-40b6-9bb4-23bcd14eeed2.jpg",
+      "size_bytes": 147121,
+      "relative_path": "f0ff2d35-c5f3-40b6-9bb4-23bcd14eeed2.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "c7b1fab6-4f30-41df-9196-cd01a14a0aa3.jpg",
+      "size_bytes": 194467,
+      "relative_path": "c7b1fab6-4f30-41df-9196-cd01a14a0aa3.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "5195cfb0-24c2-439a-9cc4-e0f4d5805028.jpg",
+      "size_bytes": 192496,
+      "relative_path": "5195cfb0-24c2-439a-9cc4-e0f4d5805028.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "77c0da34-4721-431b-96ce-345c8badfd47.jpg",
+      "size_bytes": 195243,
+      "relative_path": "77c0da34-4721-431b-96ce-345c8badfd47.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "ca9a2909-355a-4363-ad7e-011aeb84dd63.jpg",
+      "size_bytes": 197258,
+      "relative_path": "ca9a2909-355a-4363-ad7e-011aeb84dd63.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "8cadd213-3cf2-43af-8f2d-9a48ecda5b28.jpg",
+      "size_bytes": 199024,
+      "relative_path": "8cadd213-3cf2-43af-8f2d-9a48ecda5b28.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "e6a71fe4-8b6f-4002-91c7-d2f53968a56d.jpg",
+      "size_bytes": 185397,
+      "relative_path": "e6a71fe4-8b6f-4002-91c7-d2f53968a56d.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "3f50bf7c-69f0-4d82-a3fe-5cad9a2a52e8.jpg",
+      "size_bytes": 181476,
+      "relative_path": "3f50bf7c-69f0-4d82-a3fe-5cad9a2a52e8.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "9e029d40-8e33-449e-aad4-caa58bb975fa.jpg",
+      "size_bytes": 186817,
+      "relative_path": "9e029d40-8e33-449e-aad4-caa58bb975fa.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "8dd47e92-4466-48c0-bedf-5cc91c16efc5.jpg",
+      "size_bytes": 187364,
+      "relative_path": "8dd47e92-4466-48c0-bedf-5cc91c16efc5.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "2f841cdb-8321-43d0-878c-60b33456a484.jpg",
+      "size_bytes": 186817,
+      "relative_path": "2f841cdb-8321-43d0-878c-60b33456a484.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "cde395f1-6fa5-496a-a87c-ccda62d4da64.jpg",
+      "size_bytes": 187364,
+      "relative_path": "cde395f1-6fa5-496a-a87c-ccda62d4da64.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "57b0abb2-129d-46db-9a93-8dc76281abd4.jpg",
+      "size_bytes": 190643,
+      "relative_path": "57b0abb2-129d-46db-9a93-8dc76281abd4.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "1a209ec4-263b-4211-922c-6f7934f2f092.jpg",
+      "size_bytes": 183282,
+      "relative_path": "1a209ec4-263b-4211-922c-6f7934f2f092.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "6edebe7c-77de-4525-b793-a00cb85498f4.jpg",
+      "size_bytes": 186227,
+      "relative_path": "6edebe7c-77de-4525-b793-a00cb85498f4.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "8cf929ae-6a8b-47bf-a29c-668120609563.jpg",
+      "size_bytes": 218642,
+      "relative_path": "8cf929ae-6a8b-47bf-a29c-668120609563.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "544528a0-9fbf-48dd-bb6a-f69444be3a95.jpg",
+      "size_bytes": 223210,
+      "relative_path": "544528a0-9fbf-48dd-bb6a-f69444be3a95.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "d7e70fc5-af59-48f3-806b-986d0bef5646.jpg",
+      "size_bytes": 215378,
+      "relative_path": "d7e70fc5-af59-48f3-806b-986d0bef5646.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "d8e8348b-be8e-40d1-906b-04a7e8082ee3.jpg",
+      "size_bytes": 215279,
+      "relative_path": "d8e8348b-be8e-40d1-906b-04a7e8082ee3.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "ce7e341b-f756-4fb5-a824-d464b3a68dcc.jpg",
+      "size_bytes": 223210,
+      "relative_path": "ce7e341b-f756-4fb5-a824-d464b3a68dcc.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "e1cc8500-6801-4530-81c2-4844d9f15b3b.jpg",
+      "size_bytes": 215378,
+      "relative_path": "e1cc8500-6801-4530-81c2-4844d9f15b3b.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "907ad055-cece-4359-82b2-a014fe5bd3cb.jpg",
+      "size_bytes": 215378,
+      "relative_path": "907ad055-cece-4359-82b2-a014fe5bd3cb.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "357b2e45-a173-420c-9d94-406d912ea6ab.jpg",
+      "size_bytes": 215378,
+      "relative_path": "357b2e45-a173-420c-9d94-406d912ea6ab.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "deb4e6fd-8e92-4f85-96e4-cfdb61e29229.jpg",
+      "size_bytes": 215279,
+      "relative_path": "deb4e6fd-8e92-4f85-96e4-cfdb61e29229.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "f433c267-a30b-4dc4-b39a-6c0f6da5a73a.jpg",
+      "size_bytes": 214679,
+      "relative_path": "f433c267-a30b-4dc4-b39a-6c0f6da5a73a.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "eca482e4-5552-4000-aedf-a5ee7d97f12c.jpg",
+      "size_bytes": 203836,
+      "relative_path": "eca482e4-5552-4000-aedf-a5ee7d97f12c.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "cb2ed8ac-67e3-47d7-8800-6bc4d92ffb69.jpg",
+      "size_bytes": 201030,
+      "relative_path": "cb2ed8ac-67e3-47d7-8800-6bc4d92ffb69.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "146aa468-5aa7-411b-8f14-4ce20201fe6d.jpg",
+      "size_bytes": 202038,
+      "relative_path": "146aa468-5aa7-411b-8f14-4ce20201fe6d.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "eca47077-869b-49fd-ad4d-8fc27c0791c3.jpg",
+      "size_bytes": 207602,
+      "relative_path": "eca47077-869b-49fd-ad4d-8fc27c0791c3.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "e2c61f16-acd8-4cd9-ad8c-ff0a9f5e9413.jpg",
+      "size_bytes": 208843,
+      "relative_path": "e2c61f16-acd8-4cd9-ad8c-ff0a9f5e9413.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "3163c7c7-536c-4a8b-947c-8f01c9581a45.jpg",
+      "size_bytes": 212856,
+      "relative_path": "3163c7c7-536c-4a8b-947c-8f01c9581a45.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "dbdc3af5-d601-44a0-ba47-40d1a5c0b871.jpg",
+      "size_bytes": 211138,
+      "relative_path": "dbdc3af5-d601-44a0-ba47-40d1a5c0b871.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "9659de4b-114d-48ac-bc06-c3ebd3fd58f3.jpg",
+      "size_bytes": 237048,
+      "relative_path": "9659de4b-114d-48ac-bc06-c3ebd3fd58f3.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "c0d52417-59ab-4580-b639-def8eae1f8b5.jpg",
+      "size_bytes": 212856,
+      "relative_path": "c0d52417-59ab-4580-b639-def8eae1f8b5.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "31651323-55f0-46df-97d7-117a502ce740.jpg",
+      "size_bytes": 211138,
+      "relative_path": "31651323-55f0-46df-97d7-117a502ce740.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "9b1d31d9-4d32-4c50-be34-604629657c8f.jpg",
+      "size_bytes": 237048,
+      "relative_path": "9b1d31d9-4d32-4c50-be34-604629657c8f.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "9347f358-d5aa-4deb-8d83-0abe19121d4d.jpg",
+      "size_bytes": 223414,
+      "relative_path": "9347f358-d5aa-4deb-8d83-0abe19121d4d.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "bc6fb577-965a-47f8-ba85-276006d2b098.jpg",
+      "size_bytes": 223445,
+      "relative_path": "bc6fb577-965a-47f8-ba85-276006d2b098.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M78_1_VAR_PATH_Upgrade_Validated_20260818.xlsx",
+      "size_bytes": 680882,
+      "relative_path": "M78_1_VAR_PATH_Upgrade_Validated_20260818.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M78_Hierarchical_Evidence_Fusion_20260817.xlsx",
+      "size_bytes": 539371,
+      "relative_path": "M78_Hierarchical_Evidence_Fusion_20260817.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M77_Evidence_Bound_Hierarchical_Router_20260817.xlsx",
+      "size_bytes": 469529,
+      "relative_path": "M77_Evidence_Bound_Hierarchical_Router_20260817.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M76_3_TCM_Stability_Upgrade_20260817.xlsx",
+      "size_bytes": 326838,
+      "relative_path": "M76_3_TCM_Stability_Upgrade_20260817.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M76_2_BCI_Market_Consensus_Upgrade_20260817.xlsx",
+      "size_bytes": 147129,
+      "relative_path": "M76_2_BCI_Market_Consensus_Upgrade_20260817.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "94360558-e152-4ff9-ab1e-9b0c32639de4.png",
+      "size_bytes": 178195,
+      "relative_path": "94360558-e152-4ff9-ab1e-9b0c32639de4.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M76_1_MarketFlow_Month_Experiment_20260817.xlsx",
+      "size_bytes": 53652,
+      "relative_path": "M76_1_MarketFlow_Month_Experiment_20260817.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "e8084779-f5cb-4b93-b0d0-596754ee2f90.png",
+      "size_bytes": 25166,
+      "relative_path": "e8084779-f5cb-4b93-b0d0-596754ee2f90.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M76_Family_Decorrelated_Stability_Gate_20260817.xlsx",
+      "size_bytes": 78736,
+      "relative_path": "M76_Family_Decorrelated_Stability_Gate_20260817.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M75_Selective_Score_Confidence_Upgrade_20260816.xlsx",
+      "size_bytes": 56077,
+      "relative_path": "M75_Selective_Score_Confidence_Upgrade_20260816.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M74_1_OneYear_Validation_Audit_20260815.xlsx",
+      "size_bytes": 17524,
+      "relative_path": "M74_1_OneYear_Validation_Audit_20260815.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M74_PseudoFavorite_SelectiveDispersion_Upgrade_20260815.xlsx",
+      "size_bytes": 31166,
+      "relative_path": "M74_PseudoFavorite_SelectiveDispersion_Upgrade_20260815.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M73_Sporttery_Temporal_Adaptive_NearYear_SelfEvolved_20260814.xlsx",
+      "size_bytes": 17734,
+      "relative_path": "M73_Sporttery_Temporal_Adaptive_NearYear_SelfEvolved_20260814.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M72_Sporttery_All_Domain_Validated_20260814.xlsx",
+      "size_bytes": 40301,
+      "relative_path": "M72_Sporttery_All_Domain_Validated_20260814.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M71_Dual_Goal_Regional_80_Saudi_Portugal_Sweden_Norway_20260814.xlsx",
+      "size_bytes": 50582,
+      "relative_path": "M71_Dual_Goal_Regional_80_Saudi_Portugal_Sweden_Norway_20260814.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M70_Dual_Goal_Selective_80_SELF_VALIDATED_20260814.xlsx",
+      "size_bytes": 33436,
+      "relative_path": "M70_Dual_Goal_Selective_80_SELF_VALIDATED_20260814.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M69_Dual_Goal_Selective_85_20260814.xlsx",
+      "size_bytes": 30206,
+      "relative_path": "M69_Dual_Goal_Selective_85_20260814.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_19_DRAW_CONFLICT_SCORE_VOTE_SECOND_LEG_VALIDATED_20260814.xlsx",
+      "size_bytes": 17337,
+      "relative_path": "M_Fusion_v5_19_DRAW_CONFLICT_SCORE_VOTE_SECOND_LEG_VALIDATED_20260814.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "d68a6866-9cb0-4a63-b784-37cd41c1ac82.jpg",
+      "size_bytes": 281211,
+      "relative_path": "d68a6866-9cb0-4a63-b784-37cd41c1ac82.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "94a7be01-f101-43cc-ae48-63265331ecd5.jpg",
+      "size_bytes": 276169,
+      "relative_path": "94a7be01-f101-43cc-ae48-63265331ecd5.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "ba9e4ff5-87e8-4683-927d-1546dbea7737.jpg",
+      "size_bytes": 259942,
+      "relative_path": "ba9e4ff5-87e8-4683-927d-1546dbea7737.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "71799a9b-1d3c-4922-a6e3-7a6bf7ea150b.jpg",
+      "size_bytes": 281211,
+      "relative_path": "71799a9b-1d3c-4922-a6e3-7a6bf7ea150b.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "33bf4b61-f910-4eb6-bdfa-dc9b69cb1ab1.jpg",
+      "size_bytes": 259942,
+      "relative_path": "33bf4b61-f910-4eb6-bdfa-dc9b69cb1ab1.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "8ffe99c3-4695-4d8e-b5d1-34d7a5c7d7a8.jpg",
+      "size_bytes": 259942,
+      "relative_path": "8ffe99c3-4695-4d8e-b5d1-34d7a5c7d7a8.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_18_PRIORITY_SSMR_HTC2_20260813.xlsx",
+      "size_bytes": 357604,
+      "relative_path": "M_Fusion_v5_18_PRIORITY_SSMR_HTC2_20260813.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_17_HC85_RECHALLENGE_20260812.xlsx",
+      "size_bytes": 331273,
+      "relative_path": "M_Fusion_v5_17_HC85_RECHALLENGE_20260812.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_16_DUAL_LT_HTC_VALIDATED_20260812.xlsx",
+      "size_bytes": 306960,
+      "relative_path": "M_Fusion_v5_16_DUAL_LT_HTC_VALIDATED_20260812.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "0d872e48-7269-403d-95f0-d68a5d49e1bb.jpg",
+      "size_bytes": 210441,
+      "relative_path": "0d872e48-7269-403d-95f0-d68a5d49e1bb.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_15_TAV_RRG_LPF_RISK_ROUTING_20260811.xlsx",
+      "size_bytes": 269210,
+      "relative_path": "M_Fusion_v5_15_TAV_RRG_LPF_RISK_ROUTING_20260811.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_14_ORV_EDGE_CORRECTION_VALIDATED_20260810.xlsx",
+      "size_bytes": 225378,
+      "relative_path": "M_Fusion_v5_14_ORV_EDGE_CORRECTION_VALIDATED_20260810.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_13_AUG_EDGE_HARDLOCK_VALIDATED_20260807.xlsx",
+      "size_bytes": 174905,
+      "relative_path": "M_Fusion_v5_13_AUG_EDGE_HARDLOCK_VALIDATED_20260807.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_12_DERBY_DEFENSE_SECOND_LEG_VALIDATED_20260806.xlsx",
+      "size_bytes": 125798,
+      "relative_path": "M_Fusion_v5_12_DERBY_DEFENSE_SECOND_LEG_VALIDATED_20260806.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_11_PRE_SALE_VISIBILITY_READINESS_VALIDATED_20260805.xlsx",
+      "size_bytes": 78182,
+      "relative_path": "M_Fusion_v5_11_PRE_SALE_VISIBILITY_READINESS_VALIDATED_20260805.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_10_LINEUP_INTEGRITY_HIST_BACKTEST_20260804.xlsx",
+      "size_bytes": 45855,
+      "relative_path": "M_Fusion_v5_10_LINEUP_INTEGRITY_HIST_BACKTEST_20260804.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(15).png",
+      "size_bytes": 73206,
+      "relative_path": "image(15).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_9_1_READABLE_FULL_OUTPUT_20260803.xlsx",
+      "size_bytes": 179098,
+      "relative_path": "M_Fusion_v5_9_1_READABLE_FULL_OUTPUT_20260803.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_9_NEAR_YEAR_SINGLE_PICK_VALIDATION_20260803.xlsx",
+      "size_bytes": 158674,
+      "relative_path": "M_Fusion_v5_9_NEAR_YEAR_SINGLE_PICK_VALIDATION_20260803.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_9_SINGLE_PICK_ENGINE_20260803.xlsx",
+      "size_bytes": 124474,
+      "relative_path": "M_Fusion_v5_9_SINGLE_PICK_ENGINE_20260803.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_8_SHADOW_HISTORICAL_VALIDATION_20260803.xlsx",
+      "size_bytes": 107234,
+      "relative_path": "M_Fusion_v5_8_SHADOW_HISTORICAL_VALIDATION_20260803.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_7_EXECUTABLE_GUARDRAILS_260802_REVALIDATED_20260803.xlsx",
+      "size_bytes": 80756,
+      "relative_path": "M_Fusion_v5_7_EXECUTABLE_GUARDRAILS_260802_REVALIDATED_20260803.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_6_HYBRID_260801_VALIDATED_20260802.xlsx",
+      "size_bytes": 53739,
+      "relative_path": "M_Fusion_v5_6_HYBRID_260801_VALIDATED_20260802.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "足球赛事观赛笔记信息图.png",
+      "size_bytes": 1684775,
+      "relative_path": "足球赛事观赛笔记信息图.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "足球赛前观察：16场速览.png",
+      "size_bytes": 1588790,
+      "relative_path": "足球赛前观察：16场速览.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "竞彩重点分析海报.png",
+      "size_bytes": 1465760,
+      "relative_path": "竞彩重点分析海报.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_5_CHALLENGER_260731_VALIDATED_20260801.xlsx",
+      "size_bytes": 33277,
+      "relative_path": "M_Fusion_v5_5_CHALLENGER_260731_VALIDATED_20260801.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "三场赛事深度分析海报.png",
+      "size_bytes": 2045352,
+      "relative_path": "三场赛事深度分析海报.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "三场足球赛前分析海报.png",
+      "size_bytes": 1963649,
+      "relative_path": "三场足球赛前分析海报.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_4_POST260730_AUDITED_20260731.xlsx",
+      "size_bytes": 34363,
+      "relative_path": "M_Fusion_v5_4_POST260730_AUDITED_20260731.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "260730_MFusion_v5_3_结果图.png",
+      "size_bytes": 290051,
+      "relative_path": "260730_MFusion_v5_3_结果图.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_3_POST260729_VALIDATED_20260730.xlsx",
+      "size_bytes": 29950,
+      "relative_path": "M_Fusion_v5_3_POST260729_VALIDATED_20260730.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(14).png",
+      "size_bytes": 78196,
+      "relative_path": "image(14).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(13).png",
+      "size_bytes": 71702,
+      "relative_path": "image(13).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_2_SINGLE1X2_80_TARGET_config_20260728.json",
+      "size_bytes": 1805,
+      "relative_path": "M_Fusion_v5_2_SINGLE1X2_80_TARGET_config_20260728.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_2_SINGLE1X2_80_TARGET_report_20260728.md",
+      "size_bytes": 1411,
+      "relative_path": "M_Fusion_v5_2_SINGLE1X2_80_TARGET_report_20260728.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_2_SINGLE1X2_80_TARGET_20260728.xlsx",
+      "size_bytes": 198296,
+      "relative_path": "M_Fusion_v5_2_SINGLE1X2_80_TARGET_20260728.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_1_SINGLE1X2_70_GATED_config_20260728.json",
+      "size_bytes": 1935,
+      "relative_path": "M_Fusion_v5_1_SINGLE1X2_70_GATED_config_20260728.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_1_SINGLE1X2_70_GATED_report_20260728.md",
+      "size_bytes": 1140,
+      "relative_path": "M_Fusion_v5_1_SINGLE1X2_70_GATED_report_20260728.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_1_SINGLE1X2_70_GATED_20260728.xlsx",
+      "size_bytes": 145140,
+      "relative_path": "M_Fusion_v5_1_SINGLE1X2_70_GATED_20260728.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_0_UCL_2LEG_REWEIGHTED_config_20260728.json",
+      "size_bytes": 1904,
+      "relative_path": "M_Fusion_v5_0_UCL_2LEG_REWEIGHTED_config_20260728.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_0_UCL_2LEG_REWEIGHTED_report_20260728.md",
+      "size_bytes": 1641,
+      "relative_path": "M_Fusion_v5_0_UCL_2LEG_REWEIGHTED_report_20260728.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v5_0_UCL_2LEG_REWEIGHTED_20260728.xlsx",
+      "size_bytes": 96842,
+      "relative_path": "M_Fusion_v5_0_UCL_2LEG_REWEIGHTED_20260728.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_9_TOP2_SCORE70_GATED_config_20260728.json",
+      "size_bytes": 1537,
+      "relative_path": "M_Fusion_v4_9_TOP2_SCORE70_GATED_config_20260728.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_9_TOP2_SCORE70_GATED_report_20260728.md",
+      "size_bytes": 1062,
+      "relative_path": "M_Fusion_v4_9_TOP2_SCORE70_GATED_report_20260728.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_9_TOP2_SCORE70_GATED_20260728.xlsx",
+      "size_bytes": 83077,
+      "relative_path": "M_Fusion_v4_9_TOP2_SCORE70_GATED_20260728.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_8_SELECTIVE_CALIBRATED_config_20260727.json",
+      "size_bytes": 3462,
+      "relative_path": "M_Fusion_v4_8_SELECTIVE_CALIBRATED_config_20260727.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_8_SELECTIVE_CALIBRATED_report_20260727.md",
+      "size_bytes": 2242,
+      "relative_path": "M_Fusion_v4_8_SELECTIVE_CALIBRATED_report_20260727.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_8_SELECTIVE_CALIBRATED_20260727.xlsx",
+      "size_bytes": 56451,
+      "relative_path": "M_Fusion_v4_8_SELECTIVE_CALIBRATED_20260727.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "c8f5ec9fdafc6211225869f1b805a8ec.jpg",
+      "size_bytes": 246425,
+      "relative_path": "c8f5ec9fdafc6211225869f1b805a8ec.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(12).png",
+      "size_bytes": 40456,
+      "relative_path": "image(12).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_4_Dashboard_preview.png",
+      "size_bytes": 373335,
+      "relative_path": "M_Fusion_v4_4_Dashboard_preview.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_4_REGIME_GATED_upgrade_report_20260724.md",
+      "size_bytes": 1556,
+      "relative_path": "M_Fusion_v4_4_REGIME_GATED_upgrade_report_20260724.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_4_REGIME_GATED_config_20260724.json",
+      "size_bytes": 4467,
+      "relative_path": "M_Fusion_v4_4_REGIME_GATED_config_20260724.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_4_REGIME_GATED_20260724.xlsx",
+      "size_bytes": 220406,
+      "relative_path": "M_Fusion_v4_4_REGIME_GATED_20260724.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "f2223c1632d34e03212ff0b99e9a7093.jpg",
+      "size_bytes": 251373,
+      "relative_path": "f2223c1632d34e03212ff0b99e9a7093.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(11).png",
+      "size_bytes": 94489,
+      "relative_path": "image(11).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_3_SELF_VALIDATE_配置_20260723.json",
+      "size_bytes": 12520,
+      "relative_path": "M_Fusion_v4_3_SELF_VALIDATE_配置_20260723.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_3_自我验证升级报告_20260723.md",
+      "size_bytes": 2583,
+      "relative_path": "M_Fusion_v4_3_自我验证升级报告_20260723.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_3_SELF_VALIDATE_20260723.xlsx",
+      "size_bytes": 352215,
+      "relative_path": "M_Fusion_v4_3_SELF_VALIDATE_20260723.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "db117ae8389f60d73e8e5f35aa1e4a0d.jpg",
+      "size_bytes": 176901,
+      "relative_path": "db117ae8389f60d73e8e5f35aa1e4a0d.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "cb084d01c85f6715c0328903fcf9c0f9.jpg",
+      "size_bytes": 241640,
+      "relative_path": "cb084d01c85f6715c0328903fcf9c0f9.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "f2578dc96982a052c543d2a3caf94569.jpg",
+      "size_bytes": 232184,
+      "relative_path": "f2578dc96982a052c543d2a3caf94569.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(10).png",
+      "size_bytes": 141918,
+      "relative_path": "image(10).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(9).png",
+      "size_bytes": 71690,
+      "relative_path": "image(9).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_2_POSTMATCH_CAL_配置_20260722.json",
+      "size_bytes": 6761,
+      "relative_path": "M_Fusion_v4_2_POSTMATCH_CAL_配置_20260722.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_2_赛后审计与自动校验_20260722.md",
+      "size_bytes": 1372,
+      "relative_path": "M_Fusion_v4_2_赛后审计与自动校验_20260722.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_2_POSTMATCH_CAL_20260722.xlsx",
+      "size_bytes": 329296,
+      "relative_path": "M_Fusion_v4_2_POSTMATCH_CAL_20260722.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(8).png",
+      "size_bytes": 270988,
+      "relative_path": "image(8).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "ae43082e8f27666b4f8d48e20bac7ddf.jpg",
+      "size_bytes": 193692,
+      "relative_path": "ae43082e8f27666b4f8d48e20bac7ddf.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "87b1ebd8f8f586f67c35bc279cdd8013.jpg",
+      "size_bytes": 161010,
+      "relative_path": "87b1ebd8f8f586f67c35bc279cdd8013.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "8ed15ea464785bdb4651b5d91c3844e4.jpg",
+      "size_bytes": 168858,
+      "relative_path": "8ed15ea464785bdb4651b5d91c3844e4.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "4d0f274619d5f9f5b92782ccaa0e26d9.jpg",
+      "size_bytes": 234434,
+      "relative_path": "4d0f274619d5f9f5b92782ccaa0e26d9.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "3280980cdacb32e32e5a31de8db77829.jpg",
+      "size_bytes": 215724,
+      "relative_path": "3280980cdacb32e32e5a31de8db77829.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "f4b518c73ef02427ca45cfbf5abac41f.jpg",
+      "size_bytes": 197146,
+      "relative_path": "f4b518c73ef02427ca45cfbf5abac41f.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "b4d8f6b6def3f834ecd4766ace52067b.jpg",
+      "size_bytes": 221509,
+      "relative_path": "b4d8f6b6def3f834ecd4766ace52067b.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "3e64384b9084cb28c45686e5c0fd3fbb.jpg",
+      "size_bytes": 175547,
+      "relative_path": "3e64384b9084cb28c45686e5c0fd3fbb.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "Regional_X70_v3_COLD_GUARD_配置_20260721.json",
+      "size_bytes": 10954,
+      "relative_path": "Regional_X70_v3_COLD_GUARD_配置_20260721.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "Regional_X70_v3_COLD_GUARD_升级报告_20260721.md",
+      "size_bytes": 1778,
+      "relative_path": "Regional_X70_v3_COLD_GUARD_升级报告_20260721.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_1_Regional_X70_v3_COLD_GUARD_20260721.xlsx",
+      "size_bytes": 311223,
+      "relative_path": "M_Fusion_v4_1_Regional_X70_v3_COLD_GUARD_20260721.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(7).png",
+      "size_bytes": 71350,
+      "relative_path": "image(7).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_FiveLeagues_v1_配置_20260720.json",
+      "size_bytes": 9178,
+      "relative_path": "M_Fusion_v4_FiveLeagues_v1_配置_20260720.json",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_验证报告_20260720.md",
+      "size_bytes": 1167,
+      "relative_path": "M_Fusion_v4_验证报告_20260720.md",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "M_Fusion_v4_FiveLeagues_v1_六个月验证_20260720.xlsx",
+      "size_bytes": 296462,
+      "relative_path": "M_Fusion_v4_FiveLeagues_v1_六个月验证_20260720.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(6).png",
+      "size_bytes": 75902,
+      "relative_path": "image(6).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_M69_v3.1_FLOW_赛后验证与反向吸收升级版_20260720.xlsx",
+      "size_bytes": 762072,
+      "relative_path": "X70_M69_v3.1_FLOW_赛后验证与反向吸收升级版_20260720.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_M69_v3.0_FLOW_正式生产版_20260719.xlsx",
+      "size_bytes": 344080,
+      "relative_path": "X70_M69_v3.0_FLOW_正式生产版_20260719.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_M69_v2.2_FLOW_买入率资金流确认模型_20260719.xlsx",
+      "size_bytes": 287082,
+      "relative_path": "X70_M69_v2.2_FLOW_买入率资金流确认模型_20260719.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_M69_v2.1_外部大样本市场锚与自动门槛版_20260719.xlsx",
+      "size_bytes": 127195,
+      "relative_path": "X70_M69_v2.1_外部大样本市场锚与自动门槛版_20260719.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_M69_v2.0_全赛事重认证与自动降级版_20260719.xlsx",
+      "size_bytes": 96208,
+      "relative_path": "X70_M69_v2.0_全赛事重认证与自动降级版_20260719.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_M69_v1.9_串关风控与让球冻结版_20260719.xlsx",
+      "size_bytes": 70285,
+      "relative_path": "X70_M69_v1.9_串关风控与让球冻结版_20260719.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_M69_v1.8_往期数据验证升级版_20260718.xlsx",
+      "size_bytes": 52608,
+      "relative_path": "X70_M69_v1.8_往期数据验证升级版_20260718.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_M69_v1.7_赛后校准候选版_20260718.xlsx",
+      "size_bytes": 35027,
+      "relative_path": "X70_M69_v1.7_赛后校准候选版_20260718.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(5).png",
+      "size_bytes": 77445,
+      "relative_path": "image(5).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(4).png",
+      "size_bytes": 804889,
+      "relative_path": "image(4).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(3).png",
+      "size_bytes": 76777,
+      "relative_path": "image(3).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(2).png",
+      "size_bytes": 76777,
+      "relative_path": "image(2).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "32c8ecc8caff586d93ec6977ad3fe475.jpg",
+      "size_bytes": 233824,
+      "relative_path": "32c8ecc8caff586d93ec6977ad3fe475.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_跨联赛杯赛独立选择性模型_v1.6_当前模型历史测试版(1).xlsx",
+      "size_bytes": 318407,
+      "relative_path": "X70_跨联赛杯赛独立选择性模型_v1.6_当前模型历史测试版(1).xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_跨联赛杯赛独立选择性模型_v1.6_当前模型历史测试版.xlsx",
+      "size_bytes": 318407,
+      "relative_path": "X70_跨联赛杯赛独立选择性模型_v1.6_当前模型历史测试版.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_跨联赛杯赛独立选择性模型_v1.5_战术阵容环境升级版.xlsx",
+      "size_bytes": 265844,
+      "relative_path": "X70_跨联赛杯赛独立选择性模型_v1.5_战术阵容环境升级版.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_跨联赛杯赛独立选择性模型_v1.4_100上限分层优化版.xlsx",
+      "size_bytes": 236291,
+      "relative_path": "X70_跨联赛杯赛独立选择性模型_v1.4_100上限分层优化版.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_跨联赛杯赛独立选择性模型_v1.3_75门槛体彩校准升级版.xlsx",
+      "size_bytes": 221538,
+      "relative_path": "X70_跨联赛杯赛独立选择性模型_v1.3_75门槛体彩校准升级版.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "进球数模型_M68_精确进球数70门槛升级版.xlsx",
+      "size_bytes": 2177412,
+      "relative_path": "进球数模型_M68_精确进球数70门槛升级版.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "进球数模型_M67_紧凑比分严格门槛升级版.xlsx",
+      "size_bytes": 1892440,
+      "relative_path": "进球数模型_M67_紧凑比分严格门槛升级版.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "进球数模型_M66_状态转移比分覆盖升级版.xlsx",
+      "size_bytes": 1854734,
+      "relative_path": "进球数模型_M66_状态转移比分覆盖升级版.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "进球数模型_M65_近期独立自测升级版.xlsx",
+      "size_bytes": 1837418,
+      "relative_path": "进球数模型_M65_近期独立自测升级版.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_跨联赛杯赛独立选择性模型_v1.2_历史验证升级版.xlsx",
+      "size_bytes": 202963,
+      "relative_path": "X70_跨联赛杯赛独立选择性模型_v1.2_历史验证升级版.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "进球数模型_M64_近期状态出战人员升级版.xlsx",
+      "size_bytes": 1729728,
+      "relative_path": "进球数模型_M64_近期状态出战人员升级版.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "进球数模型_M63_杯赛场景战术压制升级版.xlsx",
+      "size_bytes": 1693671,
+      "relative_path": "进球数模型_M63_杯赛场景战术压制升级版.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "进球数模型_M62_半全场混关升级版.xlsx",
+      "size_bytes": 1666264,
+      "relative_path": "进球数模型_M62_半全场混关升级版.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "进球数模型_M61_进球比分升级版.xlsx",
+      "size_bytes": 1240845,
+      "relative_path": "进球数模型_M61_进球比分升级版.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "进球数模型_M60_近一年回测.xlsx",
+      "size_bytes": 468587,
+      "relative_path": "进球数模型_M60_近一年回测.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image.png",
+      "size_bytes": 604112,
+      "relative_path": "image.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "image(1).png",
+      "size_bytes": 53201,
+      "relative_path": "image(1).png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "football_model_backtest_preview.png",
+      "size_bytes": 251563,
+      "relative_path": "football_model_backtest_preview.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "b811540abaaf927a2f42b630af995599.jpg",
+      "size_bytes": 684863,
+      "relative_path": "b811540abaaf927a2f42b630af995599.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_跨联赛杯赛独立选择性模型_v1(1).xlsx",
+      "size_bytes": 89648,
+      "relative_path": "X70_跨联赛杯赛独立选择性模型_v1(1).xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_跨联赛杯赛独立选择性模型_v1.1_韩职芬超自我更迭版(1).xlsx",
+      "size_bytes": 188593,
+      "relative_path": "X70_跨联赛杯赛独立选择性模型_v1.1_韩职芬超自我更迭版(1).xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_总览预览.png",
+      "size_bytes": 333690,
+      "relative_path": "X70_总览预览.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_v1.1_韩芬规则预览.png",
+      "size_bytes": 386098,
+      "relative_path": "X70_v1.1_韩芬规则预览.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_v1.1_总览预览.png",
+      "size_bytes": 295245,
+      "relative_path": "X70_v1.1_总览预览.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "9ede1ffd709bd5fc728ba8cd89c363cd.jpg",
+      "size_bytes": 237558,
+      "relative_path": "9ede1ffd709bd5fc728ba8cd89c363cd.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "9ede1ffd709bd5fc728ba8cd89c363cd(2).jpg",
+      "size_bytes": 237558,
+      "relative_path": "9ede1ffd709bd5fc728ba8cd89c363cd(2).jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "8746280fa10750d445941013efebb19c.jpg",
+      "size_bytes": 173396,
+      "relative_path": "8746280fa10750d445941013efebb19c.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "5442295608cf36d61278bd03caa03849.jpg",
+      "size_bytes": 234724,
+      "relative_path": "5442295608cf36d61278bd03caa03849.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "5442295608cf36d61278bd03caa03849(2).jpg",
+      "size_bytes": 234724,
+      "relative_path": "5442295608cf36d61278bd03caa03849(2).jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "1971cd671dfb7c47fbb1e5be28f4191b.jpg",
+      "size_bytes": 264756,
+      "relative_path": "1971cd671dfb7c47fbb1e5be28f4191b.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "16fb0bf264e16c47a0a5d2d252c7fd84.jpg",
+      "size_bytes": 215493,
+      "relative_path": "16fb0bf264e16c47a0a5d2d252c7fd84.jpg",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_跨联赛历史验证升级模型_v1.2(1).xlsx",
+      "size_bytes": 785559,
+      "relative_path": "X70_跨联赛历史验证升级模型_v1.2(1).xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_v1.2_验证结论预览.png",
+      "size_bytes": 412796,
+      "relative_path": "X70_v1.2_验证结论预览.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_v1.2_总览预览.png",
+      "size_bytes": 380523,
+      "relative_path": "X70_v1.2_总览预览.png",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "x70_v12_validation_summary.csv",
+      "size_bytes": 9274,
+      "relative_path": "x70_v12_validation_summary.csv",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "x70_v12_independent_test_details.csv",
+      "size_bytes": 773156,
+      "relative_path": "x70_v12_independent_test_details.csv",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "x70_v12_calibrated_parameters.csv",
+      "size_bytes": 624,
+      "relative_path": "x70_v12_calibrated_parameters.csv",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_跨联赛历史验证升级模型_v1.2.xlsx",
+      "size_bytes": 785559,
+      "relative_path": "X70_跨联赛历史验证升级模型_v1.2.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_跨联赛杯赛独立选择性模型_v1.1_韩职芬超自我更迭版.xlsx",
+      "size_bytes": 188593,
+      "relative_path": "X70_跨联赛杯赛独立选择性模型_v1.1_韩职芬超自我更迭版.xlsx",
+      "status": "inventory_only_not_migrated"
+    },
+    {
+      "name": "X70_跨联赛杯赛独立选择性模型_v1.xlsx",
+      "size_bytes": 89648,
+      "relative_path": "X70_跨联赛杯赛独立选择性模型_v1.xlsx",
+      "status": "inventory_only_not_migrated"
+    }
+  ]
+}
