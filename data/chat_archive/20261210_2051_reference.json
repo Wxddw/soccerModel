@@ -1,0 +1,544 @@
+{
+  "batch": "2026-12-10",
+  "original_snapshot": "2026-12-10T20:51:00+08:00",
+  "provenance": "聊天冻结候选转录，非原文件库14:12快照；未独立核实源赔率。",
+  "core_count": 0,
+  "rows": [
+    {
+      "id": "001",
+      "home": "马赛",
+      "away": "塞尔塔",
+      "handicap": -1,
+      "wdl_single": "胜",
+      "wdl_double": "胜平",
+      "hcp_single": "负",
+      "hcp_double": "平负",
+      "goal_top3": [
+        2,
+        3,
+        1
+      ],
+      "goal_double": [
+        2,
+        3
+      ],
+      "score_top3": [
+        "1:1",
+        "2:1",
+        "1:0"
+      ],
+      "htft_top2": [
+        "胜胜",
+        "平胜"
+      ],
+      "wdl_odds": [
+        1.85,
+        3.3,
+        3.38
+      ],
+      "hcp_odds": [
+        4.22,
+        3.6,
+        1.6
+      ],
+      "reported_hcp_pct": [
+        21.8,
+        25.6,
+        52.6
+      ],
+      "reported_goal_pct": [
+        6.4,
+        17.1,
+        24.5,
+        23.4,
+        14.8,
+        8,
+        3.6,
+        2.2
+      ],
+      "goal_source": "earlier_reported_market"
+    },
+    {
+      "id": "002",
+      "home": "雅盖隆",
+      "away": "水晶宫",
+      "handicap": 1,
+      "wdl_single": "负",
+      "wdl_double": "平负",
+      "hcp_single": "胜",
+      "hcp_double": "胜负",
+      "goal_top3": [
+        3,
+        2,
+        4
+      ],
+      "goal_double": [
+        2,
+        3
+      ],
+      "score_top3": [
+        "1:2",
+        "1:1",
+        "0:2"
+      ],
+      "htft_top2": [
+        "负负",
+        "平负"
+      ],
+      "wdl_odds": [
+        4.7,
+        3.98,
+        1.48
+      ],
+      "hcp_odds": [
+        2.2,
+        3.33,
+        2.6
+      ],
+      "reported_hcp_pct": [
+        40.7,
+        26,
+        33.3
+      ],
+      "reported_goal_pct": [
+        4.2,
+        12.1,
+        21.3,
+        23.5,
+        17.7,
+        11.2,
+        5.9,
+        4.2
+      ],
+      "goal_source": "earlier_reported_market"
+    },
+    {
+      "id": "003",
+      "home": "安德莱赫特",
+      "away": "霍芬海姆",
+      "handicap": 1,
+      "wdl_single": "负",
+      "wdl_double": "胜负",
+      "hcp_single": "胜",
+      "hcp_double": "胜平",
+      "goal_top3": [
+        3,
+        2,
+        4
+      ],
+      "goal_double": [
+        2,
+        3
+      ],
+      "score_top3": [
+        "1:1",
+        "1:2",
+        "2:2"
+      ],
+      "htft_top2": [
+        "负负",
+        "胜胜"
+      ],
+      "wdl_odds": [
+        2.47,
+        3.55,
+        2.21
+      ],
+      "hcp_odds": [
+        1.49,
+        4.2,
+        4.35
+      ],
+      "reported_hcp_pct": [
+        60.3,
+        20.2,
+        19.5
+      ],
+      "reported_goal_pct": [
+        3.3,
+        10.8,
+        18.8,
+        23.4,
+        18.8,
+        12.5,
+        6.9,
+        5.5
+      ],
+      "goal_source": "earlier_reported_market"
+    },
+    {
+      "id": "004",
+      "home": "阿尔克马尔",
+      "away": "格拉茨风暴",
+      "handicap": -1,
+      "wdl_single": "胜",
+      "wdl_double": "胜平",
+      "hcp_single": "胜",
+      "hcp_double": "胜负",
+      "goal_top3": [
+        3,
+        4,
+        2
+      ],
+      "goal_double": [
+        3,
+        4
+      ],
+      "score_top3": [
+        "2:1",
+        "2:0",
+        "3:1"
+      ],
+      "htft_top2": [
+        "胜胜",
+        "平胜"
+      ],
+      "wdl_odds": [
+        1.25,
+        4.9,
+        7.4
+      ],
+      "hcp_odds": [
+        1.85,
+        3.7,
+        3.05
+      ],
+      "reported_hcp_pct": [
+        46.8,
+        23.4,
+        29.8
+      ],
+      "reported_goal_pct": [
+        3.3,
+        11,
+        18.1,
+        23.5,
+        19,
+        12.5,
+        6.9,
+        5.7
+      ],
+      "goal_source": "earlier_reported_market"
+    },
+    {
+      "id": "005",
+      "home": "弗赖堡",
+      "away": "帕纳辛纳科斯",
+      "handicap": -1,
+      "wdl_single": "胜",
+      "wdl_double": "胜平",
+      "hcp_single": "负",
+      "hcp_double": "胜负",
+      "goal_top3": [
+        2,
+        3,
+        1
+      ],
+      "goal_double": [
+        2,
+        3
+      ],
+      "score_top3": [
+        "1:0",
+        "1:1",
+        "2:1"
+      ],
+      "htft_top2": [
+        "胜胜",
+        "平胜"
+      ],
+      "wdl_odds": [
+        1.57,
+        3.68,
+        4.35
+      ],
+      "hcp_odds": [
+        2.82,
+        3.13,
+        2.15
+      ],
+      "reported_hcp_pct": [
+        29.4,
+        26.5,
+        44.1
+      ],
+      "reported_goal_pct": [
+        5.8,
+        16.5,
+        23.5,
+        22.3,
+        15.9,
+        9.1,
+        4.3,
+        2.7
+      ],
+      "goal_source": "proxy"
+    },
+    {
+      "id": "006",
+      "home": "AC米兰",
+      "away": "桑德兰",
+      "handicap": -1,
+      "wdl_single": "胜",
+      "wdl_double": "胜平",
+      "hcp_single": "负",
+      "hcp_double": "平负",
+      "goal_top3": [
+        2,
+        3,
+        1
+      ],
+      "goal_double": [
+        2,
+        3
+      ],
+      "score_top3": [
+        "2:1",
+        "1:0",
+        "1:1"
+      ],
+      "htft_top2": [
+        "胜胜",
+        "平胜"
+      ],
+      "wdl_odds": [
+        1.53,
+        3.7,
+        4.63
+      ],
+      "hcp_odds": [
+        3.45,
+        3.1,
+        1.9
+      ],
+      "reported_hcp_pct": [
+        27.1,
+        30.2,
+        42.7
+      ],
+      "reported_goal_pct": [
+        5.9,
+        15.9,
+        23.8,
+        23.4,
+        15.2,
+        8.9,
+        4.2,
+        2.7
+      ],
+      "goal_source": "earlier_reported_market"
+    },
+    {
+      "id": "007",
+      "home": "里昂",
+      "away": "圣吉罗斯联合",
+      "handicap": -1,
+      "wdl_single": "胜",
+      "wdl_double": "胜负",
+      "hcp_single": "负",
+      "hcp_double": "平负",
+      "goal_top3": [
+        2,
+        3,
+        1
+      ],
+      "goal_double": [
+        2,
+        3
+      ],
+      "score_top3": [
+        "1:1",
+        "1:0",
+        "2:1"
+      ],
+      "htft_top2": [
+        "胜胜",
+        "负负"
+      ],
+      "wdl_odds": [
+        2,
+        3.4,
+        2.9
+      ],
+      "hcp_odds": [
+        4.53,
+        3.65,
+        1.55
+      ],
+      "reported_hcp_pct": [
+        19.6,
+        24.3,
+        56.1
+      ],
+      "reported_goal_pct": [
+        7.1,
+        18.8,
+        24.9,
+        21.9,
+        14.4,
+        7.6,
+        3.4,
+        1.8
+      ],
+      "goal_source": "proxy"
+    },
+    {
+      "id": "008",
+      "home": "勒沃库森",
+      "away": "贝西克塔斯",
+      "handicap": -1,
+      "wdl_single": "胜",
+      "wdl_double": "胜平",
+      "hcp_single": "胜",
+      "hcp_double": "胜负",
+      "goal_top3": [
+        3,
+        4,
+        2
+      ],
+      "goal_double": [
+        3,
+        4
+      ],
+      "score_top3": [
+        "2:1",
+        "2:0",
+        "3:1"
+      ],
+      "htft_top2": [
+        "胜胜",
+        "平胜"
+      ],
+      "wdl_odds": [
+        1.31,
+        4.77,
+        6
+      ],
+      "hcp_odds": [
+        1.85,
+        3.5,
+        3.2
+      ],
+      "reported_hcp_pct": [
+        43.8,
+        23.2,
+        33
+      ],
+      "reported_goal_pct": [
+        3.2,
+        10.6,
+        17.9,
+        23.5,
+        18.3,
+        12.8,
+        7.6,
+        6.1
+      ],
+      "goal_source": "earlier_reported_market"
+    },
+    {
+      "id": "009",
+      "home": "伯恩茅斯",
+      "away": "比尔森胜利",
+      "handicap": -2,
+      "wdl_single": null,
+      "wdl_double": null,
+      "hcp_single": "负",
+      "hcp_double": "胜负",
+      "goal_top3": [
+        3,
+        4,
+        2
+      ],
+      "goal_double": [
+        3,
+        4
+      ],
+      "score_top3": [
+        "3:0",
+        "2:0",
+        "3:1"
+      ],
+      "htft_top2": [
+        "胜胜",
+        "平胜"
+      ],
+      "wdl_odds": null,
+      "hcp_odds": [
+        2.6,
+        3.65,
+        2.08
+      ],
+      "reported_hcp_pct": [
+        33.8,
+        24,
+        42.2
+      ],
+      "reported_goal_pct": [
+        3,
+        10.3,
+        17.1,
+        22.5,
+        19.2,
+        12.8,
+        8,
+        7.2
+      ],
+      "goal_source": "earlier_reported_market"
+    },
+    {
+      "id": "010",
+      "home": "圣图尔登",
+      "away": "阿贾克斯",
+      "handicap": 1,
+      "wdl_single": "负",
+      "wdl_double": "胜负",
+      "hcp_single": "胜",
+      "hcp_double": "胜负",
+      "goal_top3": [
+        3,
+        2,
+        4
+      ],
+      "goal_double": [
+        2,
+        3
+      ],
+      "score_top3": [
+        "1:1",
+        "1:2",
+        "0:1"
+      ],
+      "htft_top2": [
+        "负负",
+        "胜胜"
+      ],
+      "wdl_odds": [
+        3.3,
+        3.6,
+        1.79
+      ],
+      "hcp_odds": [
+        1.84,
+        3.6,
+        3.15
+      ],
+      "reported_hcp_pct": [
+        51,
+        22.9,
+        26.1
+      ],
+      "reported_goal_pct": [
+        4.1,
+        13,
+        20.9,
+        22.3,
+        17.8,
+        11.4,
+        6.1,
+        4.5
+      ],
+      "goal_source": "proxy"
+    }
+  ]
+}
