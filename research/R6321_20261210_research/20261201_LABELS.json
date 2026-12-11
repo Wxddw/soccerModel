@@ -1,0 +1,57 @@
+{
+  "sources": [
+    "https://site.xiaohongdan.com/jingcai/riqi/2026-12-01",
+    "https://www.cpbao.com/jczq/scheme!editNew.action?matchDate=20261201&passMode=PASS&playType=BF"
+  ],
+  "results": [
+    {
+      "id": "001",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "002",
+      "score": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "003",
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "004",
+      "score": [
+        5,
+        2
+      ]
+    },
+    {
+      "id": "005",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "006",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "007",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ]
+}

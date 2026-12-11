@@ -1,0 +1,77 @@
+{
+  "verified_git_blobs": [
+    {
+      "path": "archive/R6321_20261210_four_module_audit.zip",
+      "sha": "0ad0d393ef59a62dbfa83f784e2d69ab29ac74ac"
+    },
+    {
+      "path": "archive/R6321_20261210_research.zip",
+      "sha": "753a50ec5fc772e538ee0c3f19e3261c7aded234"
+    },
+    {
+      "path": "research/R6321_20261210_four_module_audit/README.md",
+      "sha": "c33452f4ca6d676e3150a8fb2ec85e64398377c2"
+    },
+    {
+      "path": "research/R6321_20261210_four_module_audit/replay.py",
+      "sha": "2a978b65ab9b03baaf31a2ddbb66453809c25565"
+    },
+    {
+      "path": "research/R6321_20261210_four_module_audit/shadow_contract.py",
+      "sha": "f8cdfaeb85c79a5e00f46fe72cc2a6defd3e9090"
+    },
+    {
+      "path": "research/R6321_20261210_four_module_audit/20261210_SETTLED.json",
+      "sha": "8d5f4b79b2ba3664755aef9ef6d6d785fc9c3764"
+    },
+    {
+      "path": "research/R6321_20261210_four_module_audit/20261210_AUDIT.json",
+      "sha": "cf28050d06b6e1ba323f2f9c6114b1e42c6490a7"
+    },
+    {
+      "path": "research/R6321_20261210_four_module_audit/20261210_INPUT.json",
+      "sha": "d3b7c4330d5353e71589b2e3e89d2e585ca2464e"
+    },
+    {
+      "path": "research/R6321_20261210_four_module_audit/SHA256SUMS",
+      "sha": "58d41fe4497510f60da65cdfa62735e4f827ac9d"
+    },
+    {
+      "path": "research/R6321_20261210_research/README.md",
+      "sha": "57eee6f54973786990d58a9b249da8dd2692f387"
+    },
+    {
+      "path": "research/R6321_20261210_research/model.cjs",
+      "sha": "14fec67139230387b25b8fa391caff7bdcc0b42a"
+    },
+    {
+      "path": "research/R6321_20261210_research/replay.cjs",
+      "sha": "3598e5e508c8ebb33f107d69a18dc6d6160101fb"
+    },
+    {
+      "path": "research/R6321_20261210_research/risk.cjs",
+      "sha": "6fb2033ceadff3220525de588d596da5be686e9b"
+    },
+    {
+      "path": "research/R6321_20261210_research/20261210_INPUT.json",
+      "sha": "d3b7c4330d5353e71589b2e3e89d2e585ca2464e"
+    },
+    {
+      "path": "research/R6321_20261210_research/20261201_ARCHIVE.json",
+      "sha": "2211f3ff9f58e549b33d71a72cdfcbdebe362c6a"
+    },
+    {
+      "path": "research/R6321_20261210_research/20261201_LABELS.json",
+      "sha": "7aa2c059c57f4017f37d21ba4e9f44cded2bd870"
+    },
+    {
+      "path": "research/R6321_20261210_research/20261201_REPLAY.json",
+      "sha": "c8df522139014ddaa8e17e13c086114aa6666047"
+    },
+    {
+      "path": "research/R6321_20261210_research/SHA256SUMS",
+      "sha": "b5dca45df6330238a2f7f602070d88a5ed33af22"
+    }
+  ],
+  "note": "Original ZIP bytes verified; no rerun of model or independent performance verification"
+}

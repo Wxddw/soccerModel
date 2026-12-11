@@ -1,0 +1,297 @@
+{
+  "sales_date": "2026-12-10",
+  "sources": [
+    "https://cp.zgzcw.com/dc/getKaijiangFootBall.action",
+    "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-11-europa-league-all-the-league-phase-fixtures-and-re/",
+    "https://www.uefa.com/uefaconferenceleague/news/02ac-2246ba8db3f8-6e71141c9200-1000--uefa-conference-league-matchday-5-highlights-and-round-up-m/"
+  ],
+  "matches": [
+    {
+      "id": "001",
+      "ft": "1:1",
+      "ht": "0:0",
+      "at80": "1:1",
+      "jc": "让负",
+      "goals": [
+        [
+          70,
+          "A",
+          "open"
+        ],
+        [
+          74,
+          "H",
+          "pen"
+        ]
+      ],
+      "notable_extra_events": [
+        [
+          29,
+          "A",
+          "missed_pen"
+        ]
+      ],
+      "source": "https://www.futbol24.com/match/2026/12/10/international/UEFA/Europa-League/2026-2027/League-phase/Marseille/vs/Celta"
+    },
+    {
+      "id": "002",
+      "ft": "2:2",
+      "ht": "2:1",
+      "at80": "2:2",
+      "jc": "让胜",
+      "goals": [
+        [
+          16,
+          "A",
+          "open"
+        ],
+        [
+          22,
+          "H",
+          "open"
+        ],
+        [
+          "45+5",
+          "H",
+          "pen"
+        ],
+        [
+          64,
+          "A",
+          "open"
+        ]
+      ],
+      "notable_extra_events": [],
+      "source": "https://www.cpfc.co.uk/news/match-reports/report-highlights-palace-jagiellonia-europa-league-december-2026/"
+    },
+    {
+      "id": "003",
+      "ft": "1:4",
+      "ht": "0:3",
+      "at80": "0:4",
+      "jc": "让负",
+      "goals": [
+        [
+          22,
+          "A",
+          "open"
+        ],
+        [
+          29,
+          "A",
+          "open"
+        ],
+        [
+          43,
+          "A",
+          "open"
+        ],
+        [
+          55,
+          "A",
+          "open"
+        ],
+        [
+          "90+2",
+          "H",
+          "open"
+        ]
+      ],
+      "notable_extra_events": [],
+      "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/uefa-europa-league/ma12520482/rsc-anderlecht_tsg-hoffenheim/liveticker"
+    },
+    {
+      "id": "004",
+      "ft": "1:0",
+      "ht": "0:0",
+      "at80": "0:0",
+      "jc": "让平",
+      "goals": [
+        [
+          82,
+          "H",
+          "open"
+        ]
+      ],
+      "notable_extra_events": [
+        [
+          51,
+          "H",
+          "second_yellow_red"
+        ]
+      ],
+      "source": "https://m.dongqiudi.com/en/match/54579458"
+    },
+    {
+      "id": "005",
+      "ft": "2:1",
+      "ht": "0:1",
+      "at80": "2:1",
+      "jc": "让平",
+      "goals": [
+        [
+          32,
+          "A",
+          "open"
+        ],
+        [
+          49,
+          "H",
+          "corner"
+        ],
+        [
+          53,
+          "H",
+          "open"
+        ]
+      ],
+      "notable_extra_events": [],
+      "source": "https://www.scfreiburg.com/en/latest/first-team/match-reports/2026-27/sc-come-from-behind-to-beat-panathinaikos/"
+    },
+    {
+      "id": "006",
+      "ft": "3:0",
+      "ht": "3:0",
+      "at80": "3:0",
+      "jc": "让胜",
+      "goals": [
+        [
+          12,
+          "H",
+          "unclassified"
+        ],
+        [
+          34,
+          "H",
+          "unclassified"
+        ],
+        [
+          38,
+          "H",
+          "unclassified"
+        ]
+      ],
+      "notable_extra_events": [],
+      "source": "https://www.acmilan.com/it/match-center/2026-27-uefa-europa-league-ac-milan-sunderland-afc-ehuhpaea5au1xwmjpgxouwys4"
+    },
+    {
+      "id": "007",
+      "ft": "2:2",
+      "ht": "1:1",
+      "at80": "2:1",
+      "jc": "让负",
+      "goals": [
+        [
+          22,
+          "A",
+          "open"
+        ],
+        [
+          33,
+          "H",
+          "open"
+        ],
+        [
+          62,
+          "H",
+          "open"
+        ],
+        [
+          83,
+          "A",
+          "open"
+        ]
+      ],
+      "notable_extra_events": [],
+      "source": "https://www.ysscores.com/en/match/6112259/Olympique-Lyon-vs-Union-Saint-Gilloise-events"
+    },
+    {
+      "id": "008",
+      "ft": "4:0",
+      "ht": "1:0",
+      "at80": "2:0",
+      "jc": "让胜",
+      "goals": [
+        [
+          18,
+          "H",
+          "unclassified"
+        ],
+        [
+          55,
+          "H",
+          "unclassified"
+        ],
+        [
+          86,
+          "H",
+          "unclassified"
+        ],
+        [
+          90,
+          "H",
+          "unclassified"
+        ]
+      ],
+      "notable_extra_events": [],
+      "source": "https://bjk.com.tr/en/mac_merkezi/canli/27168"
+    },
+    {
+      "id": "009",
+      "ft": "2:3",
+      "ht": "2:1",
+      "at80": "2:3",
+      "jc": "让负",
+      "goals": [
+        [
+          7,
+          "H",
+          "unclassified"
+        ],
+        [
+          17,
+          "A",
+          "unclassified"
+        ],
+        [
+          40,
+          "H",
+          "unclassified"
+        ],
+        [
+          46,
+          "A",
+          "unclassified"
+        ],
+        [
+          66,
+          "A",
+          "unclassified"
+        ]
+      ],
+      "notable_extra_events": [],
+      "source": "https://scorebeeper.com/fixtures/afc-bournemouth-vs-viktoria-plzen/19873912"
+    },
+    {
+      "id": "010",
+      "ft": "2:0",
+      "ht": "0:0",
+      "at80": "1:0",
+      "jc": "让胜",
+      "goals": [
+        [
+          52,
+          "H",
+          "open"
+        ],
+        [
+          82,
+          "H",
+          "open"
+        ]
+      ],
+      "notable_extra_events": [],
+      "source": "https://ezco.gg/football/match/sint-truiden-vs-ajax-2026-12-10/"
+    }
+  ]
+}

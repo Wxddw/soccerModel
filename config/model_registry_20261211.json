@@ -1,0 +1,192 @@
+{
+  "archive_date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "production": {
+    "version": "M79.3.6",
+    "frozen": true,
+    "complete_executable_available": false,
+    "trained_weights_available": false
+  },
+  "shadow": {
+    "baseline": "R6.3.19 MARGINAL-PERSIST / G4-CAL",
+    "recovered_package": "R6.3.21 LATE-SWING / TAIL-CAP",
+    "proposal": "R6.3.22 CANDIDATE-STABILITY / M5-TAIL",
+    "proposal_status": "unimplemented_unvalidated"
+  },
+  "FR": {
+    "level": 1,
+    "formal_core": 0,
+    "formal_combinations": 0,
+    "risk_units": 0,
+    "recovery": {
+      "ordinary_single_min": 0.45,
+      "handicap_single_min": 0.55,
+      "independent_samples_min": 100,
+      "consecutive_period_definition": null
+    }
+  },
+  "reference_proxy": {
+    "de_vig": "inverse decimal odds normalization",
+    "goal_bins": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7+"
+    ],
+    "real_eight_bin_odds_preferred": true,
+    "poisson_fallback": "low confidence",
+    "HT_share": 0.45,
+    "HT_share_status": "simplified, not trained state model",
+    "settlement": "90 min plus stoppage"
+  },
+  "CPS": {
+    "status": "proposal",
+    "candidate_gap_pp_grid": [
+      0.5,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "original_package_sensitivity_pp": [
+      2,
+      5,
+      8
+    ],
+    "evidence_families_min": 2,
+    "auto_replace": false
+  },
+  "EMC": {
+    "status": "shadow",
+    "exact_margin_bins": [
+      0,
+      1,
+      2,
+      3,
+      "4+"
+    ],
+    "historical_probe_multiplier": 1.2,
+    "probe_is_not_fitted": true,
+    "ordinary_and_handicap_separate": true
+  },
+  "OLC": {
+    "status": "review_only",
+    "historical_gap_pp": 5,
+    "score_signal": "1:1",
+    "auto_reverse": false,
+    "auto_replace": false
+  },
+  "WFC": {
+    "status": "historical_guard",
+    "weak_top1_lt": 0.5,
+    "HRI_gte": 80,
+    "buying_relative_deviation_gte": 0.25,
+    "missing_HRI_or_market_flow": "not fully triggered"
+  },
+  "AIC": {
+    "status": "research",
+    "features": [
+      "pre-match timestamp",
+      "player",
+      "position",
+      "confirmed status",
+      "expected minutes",
+      "normal minutes",
+      "replacement quality",
+      "attack",
+      "defence",
+      "cohesion",
+      "recovery",
+      "rest days"
+    ],
+    "no_postmatch_backfill": true
+  },
+  "ENP": {
+    "protect_original_goal_top2": true,
+    "independent_evidence_families_min": 2
+  },
+  "CPG": {
+    "protect_central_peaks": true
+  },
+  "G4_CAL": {
+    "separate_bins": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      "7+"
+    ],
+    "status": "shadow"
+  },
+  "M5_TAIL": {
+    "status": "proposal",
+    "max_tail_slots": 1,
+    "independent_evidence_families_min": 2
+  },
+  "HTFT_S": {
+    "status": "proposal",
+    "state_times": [
+      45,
+      60,
+      75,
+      80,
+      90
+    ],
+    "features": [
+      "margin",
+      "time",
+      "players on pitch",
+      "pre-match strength",
+      "substitutes",
+      "fatigue",
+      "schedule"
+    ],
+    "nine_joint_outcomes": true
+  },
+  "HARDLOCK": {
+    "shared_score_matrix": true,
+    "aggregate_all_marginals": true
+  },
+  "BPG_MLR": {
+    "status": "research",
+    "public_buying_ratio_is_not_exchange_volume": true,
+    "missing_data_fail_closed": true
+  },
+  "EVENT_ISO": {
+    "events": [
+      "red card",
+      "penalty",
+      "own goal",
+      "injury",
+      "VAR",
+      "unusual finishing"
+    ],
+    "keep_original_scoring": true
+  },
+  "validation": {
+    "chronological_holdout": true,
+    "freeze_before_kickoff": true,
+    "baseline_single_joint_ablation": true,
+    "metrics": [
+      "Brier",
+      "log loss",
+      "calibration",
+      "coverage",
+      "replacement harm"
+    ]
+  },
+  "missing": [
+    "complete original Production code and weights",
+    "R6.3.19 original zip raw-byte access",
+    "full historical source odds and player features",
+    "true exchange flow and liabilities",
+    "2026-12-05 handicap single and goal double",
+    "R6.3.22 tested executable"
+  ]
+}
