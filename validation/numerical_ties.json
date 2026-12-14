@@ -1,0 +1,30 @@
+[
+ {
+  "arm": "A",
+  "metric": "wdl_top1",
+  "ties": 7,
+  "hits": 2029,
+  "n": 3917
+ },
+ {
+  "arm": "A",
+  "metric": "wdl_top2",
+  "ties": 15,
+  "hits": 3068,
+  "n": 3917
+ },
+ {
+  "arm": "L",
+  "metric": "wdl_top1",
+  "ties": 0,
+  "hits": 2028,
+  "n": 3917
+ },
+ {
+  "arm": "L",
+  "metric": "wdl_top2",
+  "ties": 0,
+  "hits": 3065,
+  "n": 3917
+ }
+]

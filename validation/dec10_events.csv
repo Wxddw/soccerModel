@@ -1,0 +1,11 @@
+id,goals,additional,incomplete
+001,"[[70, 'A', 'open'], [74, 'H', 'pen']]","[[29, 'A', 'missed_pen']]",True
+002,"[[16, 'A', 'open'], [22, 'H', 'open'], ['45+5', 'H', 'pen'], [64, 'A', 'open']]",[],True
+003,"[[22, 'A', 'open'], [29, 'A', 'open'], [43, 'A', 'open'], [55, 'A', 'open'], ['90+2', 'H', 'open']]",[],True
+004,"[[82, 'H', 'open']]","[[51, 'H', 'second_yellow_red']]",True
+005,"[[32, 'A', 'open'], [49, 'H', 'corner'], [53, 'H', 'open']]",[],True
+006,"[[12, 'H', 'unclassified'], [34, 'H', 'unclassified'], [38, 'H', 'unclassified']]",[],True
+007,"[[22, 'A', 'open'], [33, 'H', 'open'], [62, 'H', 'open'], [83, 'A', 'open']]",[],True
+008,"[[18, 'H', 'unclassified'], [55, 'H', 'unclassified'], [86, 'H', 'unclassified'], [90, 'H', 'unclassified']]",[],True
+009,"[[7, 'H', 'unclassified'], [17, 'A', 'unclassified'], [40, 'H', 'unclassified'], [46, 'A', 'unclassified'], [66, 'A', 'unclassified']]",[],True
+010,"[[52, 'H', 'open'], [82, 'H', 'open']]",[],True

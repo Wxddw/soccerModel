@@ -1,0 +1,8 @@
+{
+ "version":"R6.3.24","mode":"Shadow research only","production":"M79.3.6 frozen",
+ "FR":1,"formal_core":[],"formal_combinations":[],"stake_u":0,"certified_independent_forward_n":0,
+ "selection":"experiments/locked.json","parameters":"config/research_parameters.json",
+ "league":"L on Football-Data first collection averages", "lottery":"JC_soft, full SP diagnostic only",
+ "disabled":["live stakes","AIC effects","liability inference","automatic CPS","OLC reversal"],
+ "advance":false
+}

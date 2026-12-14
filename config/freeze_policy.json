@@ -1,0 +1,7 @@
+{
+ "timezone":"UTC with offsets required", "result":"90 minutes plus stoppage only",
+ "history":"no same-day statistics; external market time not certified",
+ "prospective":"fetched before freeze < kickoff, append-only new batch; recheck kickoff, fixtures, source hashes and 90-minute result before counting; separate arms",
+ "audit_20261214":"League fixtures.csv uses UK time. JC_soft uses displayed China Standard Time, sales batch Dec 14. Do not pool tracks.",
+ "allow_postmatch_backfill":false, "evidence_families_for_replacement":2, "automatic_replacement":false
+}
