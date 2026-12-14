@@ -1,0 +1,8 @@
+{
+ "seed":6324,"elo":{"K":24,"home":55,"scale":400},
+ "fin_windows":[5,10,20,40],"devig":["inverse","shin","power","or"],
+ "gs":{"pois":[0],"dc":[-0.08,-0.04,0.03],"biv":[0.05,0.12],"nb":[20,50],"zip":[0.02,0.05]},
+ "temp":[0.94,0.98,1.02,1.06],"dirichlet_C":[0.01,0.1],
+ "regularization":[0.001,0.01,0.1],"margin_pseudo_n":[200,1000],
+ "matrix_size":25,"bootstrap":2000,"tolerance":1e-8
+}

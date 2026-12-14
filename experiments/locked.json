@@ -1,0 +1,15 @@
+{
+ "outcome": "power",
+ "gs": "dc0.03",
+ "cal": "temp0.94",
+ "cal_probe": "temp0.94",
+ "margin": "200",
+ "emc": true,
+ "ht": false,
+ "srg": false,
+ "fin_probe": "fin10",
+ "fin": "off",
+ "validation_ll": 2.849253588422799,
+ "baseline_ll": 2.8527621445438065,
+ "accept_combination": true
+}
