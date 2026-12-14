@@ -1,0 +1,23 @@
+[
+ {
+  "file": "live270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2",
+  "sha256": "ac748c682df53d600493c1acc19642bc097fec21919cb090436cc1975647c345",
+  "bytes": 105411,
+  "fetched_utc": "2026-12-14T13:17:02.794091+00:00"
+ },
+ {
+  "file": "live271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2",
+  "sha256": "116200da8695aefa66c0ee12104f88f44708959fe9097b3925feae86eb935a44",
+  "bytes": 124941,
+  "fetched_utc": "2026-12-14T13:17:02.968790+00:00"
+ },
+ {
+  "file": "live272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2",
+  "sha256": "b79ef58e4243b035189e23f348620a4230c369d0dea608c9eee23b4d94ca27eb",
+  "bytes": 106208,
+  "fetched_utc": "2026-12-14T13:17:02.623563+00:00"
+ }
+]

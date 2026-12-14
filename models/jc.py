@@ -5,24 +5,25 @@ import numpy as np
 import pandas as pd
 from .archive import read,settle,side,save
 
-def load():
+def load(live=False):
  records={}
- for p in sorted(Path('.cache').glob('*.html')):
+ paths=[Path('.cache')/n for n in ['today.html','live270.html','live271.html','live272.html']] if live else sorted(Path('.cache').glob('2026-*.html'))
+ for p in paths:
   for row in re.split(r'(?=<tr [^>]*data-fixtureid=)',p.read_bytes().decode('gb18030','replace'))[1:]:
    a=dict(re.findall('data-([a-z]+)="([^"]*)"',row.split('>')[0]))
    day=a['processdate']
-   if day!=p.name[:10]:continue
+   if (not live and day!=p.name[:10]) or (live and (day!='2026-12-14' or a['isend']!='0')):continue
    ft=re.search(r'class="score"[^>]*>(\d+:\d+)<',row)
-   if not ft or not re.fullmatch(r'[+-]?\d+',a['rangqiu']):continue
+   if (not live and not ft) or not re.fullmatch(r'[+-]?\d+',a['rangqiu']):continue
    id=a['matchnum'][-3:]
    k=(day,id)
-   meta=dict(day=day,id=id,fid=a['fixtureid'],league=a['simpleleague'],home=a['homesxname'],away=a['awaysxname'],kickoff=a['matchdate']+'T'+a['matchtime']+':00+08:00',line=int(a['rangqiu']),ft=ft[1])
+   meta=dict(day=day,id=id,fid=a['fixtureid'],league=a['simpleleague'],home=a['homesxname'],away=a['awaysxname'],kickoff=a['matchdate']+'T'+a['matchtime']+':00+08:00',line=int(a['rangqiu']),ft=ft[1] if not live else None)
    r=records.setdefault(k,dict(meta,prices=defaultdict(dict),hf=None,conflict=False))
    if any(r[z]!=v for z,v in meta.items()):r['conflict']=True
    for ok,game,code,odd in re.findall(r'class="s?betbtn([^"]*)" +data-type="(\w+)" data-value="([^"]+)" data-sp="([\d.]+)"',row):
     r['prices'][game][code]=float(odd)
-    if 'betbtn-ok' in ok and game=='bqc':r['hf']=''.join(dict(zip('310','胜平负'))[i] for i in code.split('-'))
-    if 'betbtn-ok' in ok and game=='spf':
+    if not live and 'betbtn-ok' in ok and game=='bqc':r['hf']=''.join(dict(zip('310','胜平负'))[i] for i in code.split('-'))
+    if not live and 'betbtn-ok' in ok and game=='spf':
      h,b=map(int,ft[1].split(':'))
      if side(h-b+meta['line'])!=dict(zip('310','胜平负'))[code]:r['conflict']=True
  return records
