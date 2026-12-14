@@ -1,0 +1,1297 @@
+[
+ {
+  "file": "2425_E0.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/E0.csv",
+  "sha256": "d0c8ce4a96d886cf60cf101f570f4a3893844226f91c7bd769eb568c49edbfa4",
+  "bytes": 197110,
+  "fetched_utc": "2026-12-14T13:09:10.834615+00:00"
+ },
+ {
+  "file": "2425_E1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/E1.csv",
+  "sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9",
+  "bytes": 286983,
+  "fetched_utc": "2026-12-14T13:09:11.149055+00:00"
+ },
+ {
+  "file": "2425_E2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/E2.csv",
+  "sha256": "d4c0ebde3806714fe01a43935409e803ca35118d746d635480eaf9574d561c49",
+  "bytes": 286638,
+  "fetched_utc": "2026-12-14T13:09:11.270657+00:00"
+ },
+ {
+  "file": "2425_E3.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/E3.csv",
+  "sha256": "fd8e1e2483478b14ce7d0cc0317ab4b8fc0abf6e44e76613d855212f8acd760d",
+  "bytes": 287557,
+  "fetched_utc": "2026-12-14T13:09:11.829740+00:00"
+ },
+ {
+  "file": "2425_EC.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/EC.csv",
+  "sha256": "efe33452b62a1bc283145dacc5fe22d00f94fde475e263389865a4e45c24dd65",
+  "bytes": 276264,
+  "fetched_utc": "2026-12-14T13:09:12.058490+00:00"
+ },
+ {
+  "file": "2425_D1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/D1.csv",
+  "sha256": "a295c58033cfe6393cbbc28f7db85671839b960c5f1153fd3678e20ad2adb92e",
+  "bytes": 156414,
+  "fetched_utc": "2026-12-14T13:09:12.139976+00:00"
+ },
+ {
+  "file": "2425_D2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/D2.csv",
+  "sha256": "781b239e26992c92dcace32d59ce2aeb91dfa24fb308b088cb4d6bc404e56ea1",
+  "bytes": 157178,
+  "fetched_utc": "2026-12-14T13:09:12.729353+00:00"
+ },
+ {
+  "file": "2425_I1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/I1.csv",
+  "sha256": "79d87a5b18771e066ac7419b7876bfd9771a68ca117a9712375d6bc9685abee3",
+  "bytes": 191722,
+  "fetched_utc": "2026-12-14T13:09:12.980881+00:00"
+ },
+ {
+  "file": "2425_I2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/I2.csv",
+  "sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d",
+  "bytes": 192674,
+  "fetched_utc": "2026-12-14T13:09:13.073447+00:00"
+ },
+ {
+  "file": "2425_SP1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/SP1.csv",
+  "sha256": "c086e96d6a53f6e6c0fce4e35db0d1728c773b4362323da0161a34769e315a36",
+  "bytes": 192863,
+  "fetched_utc": "2026-12-14T13:09:13.649047+00:00"
+ },
+ {
+  "file": "2425_SP2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/SP2.csv",
+  "sha256": "60a8a03e5a477a10bcea5e31379df089d1927b6e388e333e115274dba78b79a3",
+  "bytes": 230032,
+  "fetched_utc": "2026-12-14T13:09:13.949278+00:00"
+ },
+ {
+  "file": "2425_F1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/F1.csv",
+  "sha256": "fe6ae6a0c30d05f0ac88e0fc4a31452c7203e2b444703dfa941e22f38f20ab63",
+  "bytes": 154703,
+  "fetched_utc": "2026-12-14T13:09:14.062747+00:00"
+ },
+ {
+  "file": "2425_F2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/F2.csv",
+  "sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37",
+  "bytes": 155252,
+  "fetched_utc": "2026-12-14T13:09:14.558988+00:00"
+ },
+ {
+  "file": "2425_N1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/N1.csv",
+  "sha256": "7f97f0a7fd1f9b2cff6ac09588cdc14fd07f19950cb75e821fa58ab41e541d0a",
+  "bytes": 155460,
+  "fetched_utc": "2026-12-14T13:09:14.859629+00:00"
+ },
+ {
+  "file": "2425_P1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/P1.csv",
+  "sha256": "e3cceff81e471c59e72c1f60f81b2e62df21d1a58af167062d4915484da00255",
+  "bytes": 153596,
+  "fetched_utc": "2026-12-14T13:09:14.982557+00:00"
+ },
+ {
+  "file": "2425_B1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/B1.csv",
+  "sha256": "fcc3ec3a7bdd57ec42df76bb03aa1858ee18be88886a379f42b4c7b2e7f5d0eb",
+  "bytes": 158659,
+  "fetched_utc": "2026-12-14T13:09:15.467450+00:00"
+ },
+ {
+  "file": "2425_T1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/T1.csv",
+  "sha256": "fd91680cc815f356c94fdd733078431ca771707305994ec49c5f1270cf9c9f5c",
+  "bytes": 173297,
+  "fetched_utc": "2026-12-14T13:09:15.862852+00:00"
+ },
+ {
+  "file": "2425_G1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/G1.csv",
+  "sha256": "b0d0e4a3dc9054083763f205c808720c51cd55034282303e8a9f1d60be8321c9",
+  "bytes": 117759,
+  "fetched_utc": "2026-12-14T13:09:15.963704+00:00"
+ },
+ {
+  "file": "2425_SC0.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/SC0.csv",
+  "sha256": "a7e7c7512a04784c8c8d9a82a3bb24a3c67c9a6afa533a661d8fbbbbec293118",
+  "bytes": 118635,
+  "fetched_utc": "2026-12-14T13:09:16.458100+00:00"
+ },
+ {
+  "file": "2425_SC1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/SC1.csv",
+  "sha256": "b143cf1d7b88c785fdd08b7ed6c4b9c09198cb8371ccbb0341a0f5b15a6e8328",
+  "bytes": 93788,
+  "fetched_utc": "2026-12-14T13:09:16.782452+00:00"
+ },
+ {
+  "file": "2425_SC2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/SC2.csv",
+  "sha256": "ec461780f7761d848a48a6dcc4259feaa452025ca71b11b4349584228f05eec2",
+  "bytes": 94833,
+  "fetched_utc": "2026-12-14T13:09:16.894242+00:00"
+ },
+ {
+  "file": "2425_SC3.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2425/SC3.csv",
+  "sha256": "caa183e0b4dfbb68cac3ebd76a4ebeddcd0a2e90a6453d1b357ae76169b45254",
+  "bytes": 94089,
+  "fetched_utc": "2026-12-14T13:09:17.329081+00:00"
+ },
+ {
+  "file": "2526_E0.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
+  "sha256": "3e3a8352f9ada6789c508d6ca184424421fed56a30400904a4a327c583407e62",
+  "bytes": 203438,
+  "fetched_utc": "2026-12-14T13:09:17.727772+00:00"
+ },
+ {
+  "file": "2526_E1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
+  "sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74",
+  "bytes": 294390,
+  "fetched_utc": "2026-12-14T13:09:17.888851+00:00"
+ },
+ {
+  "file": "2526_E2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/E2.csv",
+  "sha256": "4c96eff8a2f20c5e26015af8609c4f90478ff055f58ab6e137cc3445bf4c67ee",
+  "bytes": 288636,
+  "fetched_utc": "2026-12-14T13:09:18.666276+00:00"
+ },
+ {
+  "file": "2526_E3.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/E3.csv",
+  "sha256": "eff4fa15cb18857091d1f0666d0b8a6c61eda7a8374feef8f2d8a38244e0e45d",
+  "bytes": 290077,
+  "fetched_utc": "2026-12-14T13:09:18.639774+00:00"
+ },
+ {
+  "file": "2526_EC.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/EC.csv",
+  "sha256": "2372229d616a57f9df3d9a401cd942df8e1909ba67017b3793c6aceaf0becf76",
+  "bytes": 276074,
+  "fetched_utc": "2026-12-14T13:09:19.267449+00:00"
+ },
+ {
+  "file": "2526_D1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/D1.csv",
+  "sha256": "618301a4b39918225a8ccc57f0f839d675e1abd92fa3a3ccd9a67acd7c79dd7f",
+  "bytes": 159944,
+  "fetched_utc": "2026-12-14T13:09:19.548048+00:00"
+ },
+ {
+  "file": "2526_D2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/D2.csv",
+  "sha256": "8bfb275286d7d620c20c7fdb164e4447e114be3de94b8372b7ac3773d71581ef",
+  "bytes": 157989,
+  "fetched_utc": "2026-12-14T13:09:19.606532+00:00"
+ },
+ {
+  "file": "2526_I1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/I1.csv",
+  "sha256": "709ae279617d16af226312bcceac941e71241745ddaf950bdac2b83afad4fcbb",
+  "bytes": 196217,
+  "fetched_utc": "2026-12-14T13:09:20.310917+00:00"
+ },
+ {
+  "file": "2526_I2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/I2.csv",
+  "sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731",
+  "bytes": 190966,
+  "fetched_utc": "2026-12-14T13:09:20.533698+00:00"
+ },
+ {
+  "file": "2526_SP1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/SP1.csv",
+  "sha256": "4ca2e285f3ee0702f6bc55fcaa4f5a15cb3aef6220735a1d15398131e21d63f5",
+  "bytes": 197653,
+  "fetched_utc": "2026-12-14T13:09:20.685317+00:00"
+ },
+ {
+  "file": "2526_SP2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/SP2.csv",
+  "sha256": "4986060e5c1d55626aef24c4bbeaaea2278b27a0b7696927405705aaa57405de",
+  "bytes": 237701,
+  "fetched_utc": "2026-12-14T13:09:21.324186+00:00"
+ },
+ {
+  "file": "2526_F1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/F1.csv",
+  "sha256": "898b7ddcd373cfe955ae353b1a98cf7f1c8757ca10b69d53039f4e098e88f192",
+  "bytes": 158471,
+  "fetched_utc": "2026-12-14T13:09:21.457776+00:00"
+ },
+ {
+  "file": "2526_F2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/F2.csv",
+  "sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017",
+  "bytes": 156238,
+  "fetched_utc": "2026-12-14T13:09:21.623114+00:00"
+ },
+ {
+  "file": "2526_N1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/N1.csv",
+  "sha256": "dfb092a866e0df4b4c8fde7778d47f41a4307f5c5ac5a6f55d2276e45c80e604",
+  "bytes": 158364,
+  "fetched_utc": "2026-12-14T13:09:22.242442+00:00"
+ },
+ {
+  "file": "2526_P1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/P1.csv",
+  "sha256": "f1353dc7404bfa0d27daa3ca6c164bb450ec20558ee02fffb7160fae182213dc",
+  "bytes": 157715,
+  "fetched_utc": "2026-12-14T13:09:22.367075+00:00"
+ },
+ {
+  "file": "2526_B1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/B1.csv",
+  "sha256": "7ba1d75b2f23ab6bf36952fa61b62e80905e2d38fa059ad389106772aebaf481",
+  "bytes": 158888,
+  "fetched_utc": "2026-12-14T13:09:22.513373+00:00"
+ },
+ {
+  "file": "2526_T1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/T1.csv",
+  "sha256": "d35e97d42b53ca870b13683da3998aa2758eeb43280fbe71d5d935bae47cdd23",
+  "bytes": 158392,
+  "fetched_utc": "2026-12-14T13:09:23.179201+00:00"
+ },
+ {
+  "file": "2526_G1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/G1.csv",
+  "sha256": "0f77e72cb9db8f5dcd298d16f20551a82d018b478fc12a67e065241f05810830",
+  "bytes": 117010,
+  "fetched_utc": "2026-12-14T13:09:23.260469+00:00"
+ },
+ {
+  "file": "2526_SC0.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/SC0.csv",
+  "sha256": "be3c45e08f09a327e3fd5289dd0b362b200f430ed5845cb18df1aca7e3ced2ee",
+  "bytes": 118594,
+  "fetched_utc": "2026-12-14T13:09:23.556099+00:00"
+ },
+ {
+  "file": "2526_SC1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/SC1.csv",
+  "sha256": "75302af065eee1c5c0c7ac3a44054aec4860d3bddcf9b358c4dc9f295058332c",
+  "bytes": 94837,
+  "fetched_utc": "2026-12-14T13:09:24.036036+00:00"
+ },
+ {
+  "file": "2526_SC2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/SC2.csv",
+  "sha256": "57cc448f55cb427f11f1123fcd551dff3d47a7a73de5a0c147982e15cf15625e",
+  "bytes": 93536,
+  "fetched_utc": "2026-12-14T13:09:24.223803+00:00"
+ },
+ {
+  "file": "2526_SC3.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2526/SC3.csv",
+  "sha256": "06cc5655e2f72c2e6a9bf4520c1fd82ee9ff5e722cdb3d23293d7980e2173959",
+  "bytes": 92537,
+  "fetched_utc": "2026-12-14T13:09:24.387985+00:00"
+ },
+ {
+  "file": "2627_E0.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+  "sha256": "2e2fc17ac4a0772c7b62f97cf5713cb636c442b70a7bf6de029c9d9fb7ad2aab",
+  "bytes": 68536,
+  "fetched_utc": "2026-12-14T13:09:24.899937+00:00"
+ },
+ {
+  "file": "2627_E1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+  "sha256": "bfec0cdfcc53a7242c28dd1f58b18acde2799262c2688834b500da78ae3eb1db",
+  "bytes": 116964,
+  "fetched_utc": "2026-12-14T13:09:25.151692+00:00"
+ },
+ {
+  "file": "2627_E2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+  "sha256": "dd8482c207322c4c4a171dcb925fea364a2cfcfd2bfe0149d0d1aed8ab96c8dc",
+  "bytes": 100166,
+  "fetched_utc": "2026-12-14T13:09:25.319031+00:00"
+ },
+ {
+  "file": "2627_E3.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+  "sha256": "d739033f7a65d912be70d9197e2c15745887a48a60e40f5dc74710b487bc3757",
+  "bytes": 104581,
+  "fetched_utc": "2026-12-14T13:09:25.773071+00:00"
+ },
+ {
+  "file": "2627_EC.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/EC.csv",
+  "sha256": "928472f7f4da191386758700f92f346fe596930cc38c4bf40e85498e130f412d",
+  "bytes": 122700,
+  "fetched_utc": "2026-12-14T13:09:26.010261+00:00"
+ },
+ {
+  "file": "2627_D1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
+  "sha256": "35add8e782fc8a571e8b56c1afb6cba5690701856a08db83db2b70799947f285",
+  "bytes": 51788,
+  "fetched_utc": "2026-12-14T13:09:26.224204+00:00"
+ },
+ {
+  "file": "2627_D2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/D2.csv",
+  "sha256": "0b058cbf61ea21733ab4e9eccf20913e41ac22b5b8adecd4c6eb876163b1e2ca",
+  "bytes": 60822,
+  "fetched_utc": "2026-12-14T13:09:26.686164+00:00"
+ },
+ {
+  "file": "2627_I1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
+  "sha256": "5b6b35cdbb1b376daa0f4937222c48970c05adf14637349553e0142db1f67d6e",
+  "bytes": 66418,
+  "fetched_utc": "2026-12-14T13:09:26.904918+00:00"
+ },
+ {
+  "file": "2627_I2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
+  "sha256": "b461860d94323a4f31c09720583d7072f9d4b7e2755f22f85cb801ada1dc314c",
+  "bytes": 76314,
+  "fetched_utc": "2026-12-14T13:09:27.159254+00:00"
+ },
+ {
+  "file": "2627_SP1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
+  "sha256": "5304485eda4d8051b2f776e63ad59b7f70fabc22aa7fdc181fcf0d4ecc30d6d0",
+  "bytes": 72357,
+  "fetched_utc": "2026-12-14T13:09:27.608757+00:00"
+ },
+ {
+  "file": "2627_SP2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/SP2.csv",
+  "sha256": "a371bba0d0d9243246633efbf5242a272b6cd4051875ba75ee3d6f74a669d1dc",
+  "bytes": 88397,
+  "fetched_utc": "2026-12-14T13:09:27.790925+00:00"
+ },
+ {
+  "file": "2627_F1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+  "sha256": "da11c055cac2b784df137045523336c880b8cbf6eb58c757f927e30debfc0a2a",
+  "bytes": 55740,
+  "fetched_utc": "2026-12-14T13:09:28.023209+00:00"
+ },
+ {
+  "file": "2627_F2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/F2.csv",
+  "sha256": "80f17ced27355d5d5015b12d7161f03804c8b0e56af5011c2406926bad0b5641",
+  "bytes": 60036,
+  "fetched_utc": "2026-12-14T13:09:28.593455+00:00"
+ },
+ {
+  "file": "2627_N1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/N1.csv",
+  "sha256": "8fb5ff2645e9a172772d54873fffedf2c2bb10666a92dad661dab1b3ebdaca6b",
+  "bytes": 63528,
+  "fetched_utc": "2026-12-14T13:09:28.680671+00:00"
+ },
+ {
+  "file": "2627_P1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/P1.csv",
+  "sha256": "1d64b1877ff3d3101f70e12036fb61291d6bab60bec13856e7e3a6b80097db3c",
+  "bytes": 55067,
+  "fetched_utc": "2026-12-14T13:09:28.932263+00:00"
+ },
+ {
+  "file": "2627_B1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/B1.csv",
+  "sha256": "9c3e3f6c639f9827e530534e06f7df9e555936636d42f475daf1fc7c2bd6cbea",
+  "bytes": 56149,
+  "fetched_utc": "2026-12-14T13:09:29.503906+00:00"
+ },
+ {
+  "file": "2627_T1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/T1.csv",
+  "sha256": "33b3df8dc6a12dd514f10b9cda522d8a3b08dcaf0d15709e2a4c8ee62d311dee",
+  "bytes": 60003,
+  "fetched_utc": "2026-12-14T13:09:29.650874+00:00"
+ },
+ {
+  "file": "2627_G1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/G1.csv",
+  "sha256": "877cbcd6a8cd1b1ad9e9c48b75fa474e9cc7db38ac5fda02ed51b0161eb168ca",
+  "bytes": 42344,
+  "fetched_utc": "2026-12-14T13:09:29.809095+00:00"
+ },
+ {
+  "file": "2627_SC0.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/SC0.csv",
+  "sha256": "e013113248f532ac6089d2e2ee485decb3c8e6e18649ee3f7a75b14517eafb28",
+  "bytes": 49670,
+  "fetched_utc": "2026-12-14T13:09:30.381958+00:00"
+ },
+ {
+  "file": "2627_SC1.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/SC1.csv",
+  "sha256": "0a8086a3b3266ed9b021a4bde9bef0319177e495d5bd9a35bba90e5ca360847e",
+  "bytes": 40291,
+  "fetched_utc": "2026-12-14T13:09:30.547805+00:00"
+ },
+ {
+  "file": "2627_SC2.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/SC2.csv",
+  "sha256": "e582ca7b3aba18b9769374215168b9cadbfc984acc5732d7127b09ce494948cc",
+  "bytes": 40899,
+  "fetched_utc": "2026-12-14T13:09:30.740685+00:00"
+ },
+ {
+  "file": "2627_SC3.csv",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/SC3.csv",
+  "sha256": "3a77460027a029ce0db6163bdae1358322343d71bfa13ed4254916e3227890ec",
+  "bytes": 38594,
+  "fetched_utc": "2026-12-14T13:09:31.234831+00:00"
+ },
+ {
+  "file": "JPN.csv",
+  "url": "https://www.football-data.co.uk/new/JPN.csv",
+  "sha256": "7bf3ab12a3f198d2052a27fc937f76906f532c19de46f6ab10190b31ae470b5f",
+  "bytes": 619378,
+  "fetched_utc": "2026-12-14T13:09:31.563749+00:00"
+ },
+ {
+  "file": "KOR.csv",
+  "url": "https://www.football-data.co.uk/new/KOR.csv",
+  "sha256": "dcd962aa4d4bc34c5730f1bc2e6704cf3f5f83799ea9ba4f6e5ed3892e8ebf53",
+  "bytes": 446821,
+  "fetched_utc": "2026-12-14T13:09:31.928893+00:00"
+ },
+ {
+  "file": "fixtures.csv",
+  "url": "https://www.football-data.co.uk/fixtures.csv",
+  "sha256": "b0a4942af3b6a6cdde6e66cbd97c29183796d232cd869c66025d6e3c5ff9ebea",
+  "bytes": 52085,
+  "fetched_utc": "2026-12-14T13:09:32.134462+00:00"
+ },
+ {
+  "file": "2026-12-13_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-12-13",
+  "sha256": "11a8bdf2346a97c3fdeefbc7956fbfe25447a4d368c5c1ec0139d85e4fe2157b",
+  "bytes": 151588,
+  "fetched_utc": "2026-12-14T13:09:34.322931+00:00"
+ },
+ {
+  "file": "2026-12-13_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-12-13",
+  "sha256": "0530e984fca1a26ef0aa9119b7480b6fccdf9ac2c8d9cc1d8a975a8c2af01743",
+  "bytes": 149647,
+  "fetched_utc": "2026-12-14T13:09:34.909861+00:00"
+ },
+ {
+  "file": "2026-12-13_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-12-13",
+  "sha256": "4fadaffdcd2fef461273cdf85c4dff575170cb59736b8e74875f7734041b876d",
+  "bytes": 147483,
+  "fetched_utc": "2026-12-14T13:09:34.813759+00:00"
+ },
+ {
+  "file": "2026-12-13_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-12-13",
+  "sha256": "ab9407e600be5af4efb57bd4e3430ed8c6683d437ea5701c9323b01651283587",
+  "bytes": 204204,
+  "fetched_utc": "2026-12-14T13:09:36.297059+00:00"
+ },
+ {
+  "file": "2026-12-12_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-12-12",
+  "sha256": "bba436ccc786087cc7354194063659bd024bd4d39fea9bce9b78688c013aad8c",
+  "bytes": 151786,
+  "fetched_utc": "2026-12-14T13:09:37.229549+00:00"
+ },
+ {
+  "file": "2026-12-12_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-12-12",
+  "sha256": "d21536e70b6d8fe5a09957a48743ee47c90aa94a1afb02596fc4edb96efc9c22",
+  "bytes": 149877,
+  "fetched_utc": "2026-12-14T13:09:37.877260+00:00"
+ },
+ {
+  "file": "2026-12-12_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-12-12",
+  "sha256": "4ed4e6b3a43027196a2844294905af9a593e589a9d0798dd33ed0e1460841d79",
+  "bytes": 147697,
+  "fetched_utc": "2026-12-14T13:09:39.195025+00:00"
+ },
+ {
+  "file": "2026-12-12_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-12-12",
+  "sha256": "4725bc15ad5d5e8112ea7ce59b01b6f1c0ef95bde7d74466efc07bca8aefb0cd",
+  "bytes": 204406,
+  "fetched_utc": "2026-12-14T13:09:39.223773+00:00"
+ },
+ {
+  "file": "2026-12-11_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-12-11",
+  "sha256": "7606ffac5809468d80f4bafdb8b657b0d34c385fc4393742216d3df0c42b2c09",
+  "bytes": 112380,
+  "fetched_utc": "2026-12-14T13:09:39.443836+00:00"
+ },
+ {
+  "file": "2026-12-11_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-12-11",
+  "sha256": "0d4230051ac55235358c9e2f43d1a92ad0e84f7f503807ee0a8cb4b7aec430bc",
+  "bytes": 109549,
+  "fetched_utc": "2026-12-14T13:09:40.729683+00:00"
+ },
+ {
+  "file": "2026-12-11_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-12-11",
+  "sha256": "d2a2f9a719946ddda109f4f26430a3ba5fbed1195bb61bcd997015efdfd52231",
+  "bytes": 108655,
+  "fetched_utc": "2026-12-14T13:09:42.008051+00:00"
+ },
+ {
+  "file": "2026-12-11_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-12-11",
+  "sha256": "7059ff18a1324c3db31b7a3d63bc4c772a044ea72a6225381480718aa0670775",
+  "bytes": 131108,
+  "fetched_utc": "2026-12-14T13:09:41.324884+00:00"
+ },
+ {
+  "file": "2026-12-10_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-12-10",
+  "sha256": "4edf905feefe294982bbfae97d236a5e5bfb9320597a891ea75954d06afffcbd",
+  "bytes": 117929,
+  "fetched_utc": "2026-12-14T13:09:43.029965+00:00"
+ },
+ {
+  "file": "2026-12-10_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-12-10",
+  "sha256": "3ec03d0087fa4923cd48535b81a04af75be74b516d8b45eb4ccc9cde8d682975",
+  "bytes": 115499,
+  "fetched_utc": "2026-12-14T13:09:43.949037+00:00"
+ },
+ {
+  "file": "2026-12-10_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-12-10",
+  "sha256": "3a1803583d848b45c0f839d2a1b0f688569d805f728b90316eaaac0d97dc0823",
+  "bytes": 114377,
+  "fetched_utc": "2026-12-14T13:09:47.171266+00:00"
+ },
+ {
+  "file": "2026-12-10_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-12-10",
+  "sha256": "0f654a3b2dd3150c34302edf477683596fc6966d671025017c04b0bb1337c629",
+  "bytes": 142542,
+  "fetched_utc": "2026-12-14T13:09:45.077994+00:00"
+ },
+ {
+  "file": "2026-12-09_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-12-09",
+  "sha256": "fe1e29c65fec2d6f7b8039a214d956f8b292173b3fda9f9c3ba48df1a94ea1f4",
+  "bytes": 118169,
+  "fetched_utc": "2026-12-14T13:09:46.003479+00:00"
+ },
+ {
+  "file": "2026-12-09_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-12-09",
+  "sha256": "254f4fc77cf0bc2d573a3101cdf06f0d2752a970f8112475feaa117bf1cb2c40",
+  "bytes": 115468,
+  "fetched_utc": "2026-12-14T13:09:47.480225+00:00"
+ },
+ {
+  "file": "2026-12-09_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-12-09",
+  "sha256": "c8476da799cf0e270d332de63c7bf63fbb2f4d5d761a268fcdc5295ae2448ef8",
+  "bytes": 114356,
+  "fetched_utc": "2026-12-14T13:09:48.088924+00:00"
+ },
+ {
+  "file": "2026-12-09_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-12-09",
+  "sha256": "5476a7991c48e09632838d91812e244c83dabd626c06bc89b6adff15a5a22a30",
+  "bytes": 142509,
+  "fetched_utc": "2026-12-14T13:09:49.508425+00:00"
+ },
+ {
+  "file": "2026-12-08_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-12-08",
+  "sha256": "bf26937be5a3686ac5822dd988e51d671fc1c4fa4a272b2db4a6631aa47e326e",
+  "bytes": 117715,
+  "fetched_utc": "2026-12-14T13:09:49.349867+00:00"
+ },
+ {
+  "file": "2026-12-08_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-12-08",
+  "sha256": "b66acf6a2caedb54bd268e7d61768158e259c7a1034b689ff31382d0704d6f40",
+  "bytes": 115482,
+  "fetched_utc": "2026-12-14T13:09:50.129873+00:00"
+ },
+ {
+  "file": "2026-12-08_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-12-08",
+  "sha256": "d4cef4368381e681d29df72ca1ef59ae83379a3c8336d1108960551020995cd8",
+  "bytes": 114352,
+  "fetched_utc": "2026-12-14T13:09:51.083092+00:00"
+ },
+ {
+  "file": "2026-12-08_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-12-08",
+  "sha256": "8eca0a96429ca54dc0a5f4e7ea08c6e7c56489293c47ec80ac0df48a52d0010f",
+  "bytes": 142513,
+  "fetched_utc": "2026-12-14T13:09:51.734297+00:00"
+ },
+ {
+  "file": "2026-12-07_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-12-07",
+  "sha256": "e1b73dbdfd472db7a994506f0b0e2225346dbaf097ef8c1eb1c46fba348d8a8d",
+  "bytes": 102267,
+  "fetched_utc": "2026-12-14T13:09:51.748947+00:00"
+ },
+ {
+  "file": "2026-12-07_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-12-07",
+  "sha256": "15badf8aeb4d412e780539f1a9e0aa99abea5b8df79ef1239469ab6c74f9dc19",
+  "bytes": 99198,
+  "fetched_utc": "2026-12-14T13:09:53.054098+00:00"
+ },
+ {
+  "file": "2026-12-07_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-12-07",
+  "sha256": "7a9d7599f8bcb79d516a8758cb1bf6a360a394518803acaad6f61ab7b1fd3704",
+  "bytes": 98619,
+  "fetched_utc": "2026-12-14T13:09:54.348840+00:00"
+ },
+ {
+  "file": "2026-12-07_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-12-07",
+  "sha256": "dc1ddf6fe1bbf1390522f27a33d61602b24b85e780b470d62f571e33623cb7c9",
+  "bytes": 112519,
+  "fetched_utc": "2026-12-14T13:09:53.723702+00:00"
+ },
+ {
+  "file": "2026-12-06_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-12-06",
+  "sha256": "0f4039989d46f1832b67f778e8a99df60180d7331ef4e6cca68cf36883161f98",
+  "bytes": 158002,
+  "fetched_utc": "2026-12-14T13:09:54.835431+00:00"
+ },
+ {
+  "file": "2026-12-06_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-12-06",
+  "sha256": "ae28603c528163046021a674344a3ef76549aaf48ed6fc4b136dd0c692abadab",
+  "bytes": 156494,
+  "fetched_utc": "2026-12-14T13:09:56.180217+00:00"
+ },
+ {
+  "file": "2026-12-06_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-12-06",
+  "sha256": "60940b4cc97e50e9c651a9ca6057caeb8053a86b359c8752a9498f0b5f12def4",
+  "bytes": 154096,
+  "fetched_utc": "2026-12-14T13:09:55.784262+00:00"
+ },
+ {
+  "file": "2026-12-06_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-12-06",
+  "sha256": "93ed94e7711f7f0f894436e63cea0b883df71b3c473614f45a6850bc81288ae9",
+  "bytes": 216573,
+  "fetched_utc": "2026-12-14T13:09:56.771826+00:00"
+ },
+ {
+  "file": "2026-12-05_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-12-05",
+  "sha256": "9c9e75a29e07459763a452a30b9b8a043f4d23bda582540a0e079539c8b60ef2",
+  "bytes": 161094,
+  "fetched_utc": "2026-12-14T13:09:57.548226+00:00"
+ },
+ {
+  "file": "2026-12-05_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-12-05",
+  "sha256": "dab2b2354c5aa66b637f5826abc594ed36b250c34cdc4a69286f1a3024f13215",
+  "bytes": 159640,
+  "fetched_utc": "2026-12-14T13:09:58.031059+00:00"
+ },
+ {
+  "file": "2026-12-05_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-12-05",
+  "sha256": "253e933a3de6f5b6f55aa0ba8c26c1f501059b157c8e591fe09dce4b9f6e33de",
+  "bytes": 157119,
+  "fetched_utc": "2026-12-14T13:09:58.396616+00:00"
+ },
+ {
+  "file": "2026-12-05_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-12-05",
+  "sha256": "09467df73f04c0514572485af9d78063f4c5667f50de1162b52fcd9e5a2930b5",
+  "bytes": 222441,
+  "fetched_utc": "2026-12-14T13:09:59.524086+00:00"
+ },
+ {
+  "file": "2026-12-04_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-12-04",
+  "sha256": "49c680feb147e4886fd4aa5e2c145fad419be379f7ba7132ccfe5d9a18031c5b",
+  "bytes": 119121,
+  "fetched_utc": "2026-12-14T13:10:00.420743+00:00"
+ },
+ {
+  "file": "2026-12-04_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-12-04",
+  "sha256": "d1bafc553d9f369c1c17614d942c00925aa0f8fa520014f08953a892757f3fc2",
+  "bytes": 116695,
+  "fetched_utc": "2026-12-14T13:10:01.199372+00:00"
+ },
+ {
+  "file": "2026-12-04_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-12-04",
+  "sha256": "9bca8df9bcc6db8ffca240958ead818bf01a5d4fe68fea277ea2a423eba26e8b",
+  "bytes": 115567,
+  "fetched_utc": "2026-12-14T13:10:02.028207+00:00"
+ },
+ {
+  "file": "2026-12-04_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-12-04",
+  "sha256": "04657347449e4e1620ce61b4ad01224b1c9e623c48f17a9df583b995e274f57b",
+  "bytes": 143744,
+  "fetched_utc": "2026-12-14T13:10:01.560647+00:00"
+ },
+ {
+  "file": "2026-12-03_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-12-03",
+  "sha256": "2d0250f537361ccd37589a6f13b12ff59bc5893439017b1e905eea73ba063ffe",
+  "bytes": 98845,
+  "fetched_utc": "2026-12-14T13:10:02.876703+00:00"
+ },
+ {
+  "file": "2026-12-03_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-12-03",
+  "sha256": "498170cf847ab4a2c0ed19d0d378d91ae2e0e2be4d45b07be8842c62a3edef73",
+  "bytes": 95933,
+  "fetched_utc": "2026-12-14T13:10:02.871268+00:00"
+ },
+ {
+  "file": "2026-12-03_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-12-03",
+  "sha256": "ff19c5010740443308a545a08d7c56be03141d2155bfbde79bc59a5525bee8db",
+  "bytes": 95443,
+  "fetched_utc": "2026-12-14T13:10:03.576552+00:00"
+ },
+ {
+  "file": "2026-12-03_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-12-03",
+  "sha256": "d91ed36c7179cd051873721d1b36e4d1cf0100f380db5eaba3c15db993ad220f",
+  "bytes": 106496,
+  "fetched_utc": "2026-12-14T13:10:04.709779+00:00"
+ },
+ {
+  "file": "2026-12-02_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-12-02",
+  "sha256": "278be51635c75a24662a8f4909bed4013c0eac4b02aec135ce7a0b41d1692d5c",
+  "bytes": 121529,
+  "fetched_utc": "2026-12-14T13:10:04.893199+00:00"
+ },
+ {
+  "file": "2026-12-02_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-12-02",
+  "sha256": "34aed24887afe4737af1790e6de5146e86ae56b8b8d4b22510d1c8393fea4365",
+  "bytes": 118906,
+  "fetched_utc": "2026-12-14T13:10:05.848602+00:00"
+ },
+ {
+  "file": "2026-12-02_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-12-02",
+  "sha256": "e35afdd06094eaff78c22328bce0e9c9780899dec4e87304a4fe0907f0c893ae",
+  "bytes": 117679,
+  "fetched_utc": "2026-12-14T13:10:06.140317+00:00"
+ },
+ {
+  "file": "2026-12-02_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-12-02",
+  "sha256": "b1cd1e885a36f445d56ff285bae78621a2212957d4becdd9f816f6465a39eaac",
+  "bytes": 148717,
+  "fetched_utc": "2026-12-14T13:10:06.549056+00:00"
+ },
+ {
+  "file": "2026-12-01_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-12-01",
+  "sha256": "c93c92e40134db3497a02864856efe519625cfb277118e80301e2f6d2b5bfdda",
+  "bytes": 108891,
+  "fetched_utc": "2026-12-14T13:10:07.672673+00:00"
+ },
+ {
+  "file": "2026-12-01_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-12-01",
+  "sha256": "3735627405ce075bb0dc1cde5c3621b5bf123a5bf8b2936bd324d966f1ee97c5",
+  "bytes": 105984,
+  "fetched_utc": "2026-12-14T13:10:07.928282+00:00"
+ },
+ {
+  "file": "2026-12-01_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-12-01",
+  "sha256": "502c575bdcc5c60c4d3f9a488c7f4e22c7f65b9ee51c307987158a08fe188b6b",
+  "bytes": 105181,
+  "fetched_utc": "2026-12-14T13:10:09.153728+00:00"
+ },
+ {
+  "file": "2026-12-01_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-12-01",
+  "sha256": "ef926ccaea51f5157432050840693fc1313eb58f9c0c4559fcc15e4bfb072df6",
+  "bytes": 124791,
+  "fetched_utc": "2026-12-14T13:10:08.844066+00:00"
+ },
+ {
+  "file": "2026-11-30_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-30",
+  "sha256": "61203e03eeac4024ef71ab83159314db30f3b288a1a47743aed32ae8fbea7ca4",
+  "bytes": 105339,
+  "fetched_utc": "2026-12-14T13:10:09.209517+00:00"
+ },
+ {
+  "file": "2026-11-30_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-30",
+  "sha256": "729fafc1e9fd0c5a2bbd1636a097031ffe80996ee4defd197c77e4ea62d2b8fd",
+  "bytes": 102595,
+  "fetched_utc": "2026-12-14T13:10:09.900747+00:00"
+ },
+ {
+  "file": "2026-11-30_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-30",
+  "sha256": "2e7b694e09ecb6b112e864f3a8ac121867ac409389cf34a468ab62340c26184e",
+  "bytes": 101895,
+  "fetched_utc": "2026-12-14T13:10:11.116438+00:00"
+ },
+ {
+  "file": "2026-11-30_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-30",
+  "sha256": "99ba661fe4da5ac7aba45462c18186fe745af65b45401225abb1b03a43ff044a",
+  "bytes": 118666,
+  "fetched_utc": "2026-12-14T13:10:11.035419+00:00"
+ },
+ {
+  "file": "2026-11-29_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-29",
+  "sha256": "a83b0da9c33a1109549a3e21ed95a52aab58088db2c541f30d00f697afd04118",
+  "bytes": 161238,
+  "fetched_utc": "2026-12-14T13:10:11.380037+00:00"
+ },
+ {
+  "file": "2026-11-29_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-29",
+  "sha256": "f8de3f729e07685afa9a437ed580fea53f12777cd3c2faea1cf2f68253f42b84",
+  "bytes": 159766,
+  "fetched_utc": "2026-12-14T13:10:11.920676+00:00"
+ },
+ {
+  "file": "2026-11-29_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-29",
+  "sha256": "93695b29b15d5aa041b74e731d98623e4d2d3a848343b3f2d2b513cabd9bbaa9",
+  "bytes": 157271,
+  "fetched_utc": "2026-12-14T13:10:12.918839+00:00"
+ },
+ {
+  "file": "2026-11-29_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-29",
+  "sha256": "2ec83cdfa9bd76ac539c93136564407cd66e3fa8ff31cf643a9a96262c46813c",
+  "bytes": 222559,
+  "fetched_utc": "2026-12-14T13:10:13.604545+00:00"
+ },
+ {
+  "file": "2026-11-28_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-28",
+  "sha256": "32a88b1f1fd627f7f7bf588e959be6bcfcf0068c6ba51b6d6d5f8a29a50f713d",
+  "bytes": 161606,
+  "fetched_utc": "2026-12-14T13:10:13.455536+00:00"
+ },
+ {
+  "file": "2026-11-28_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-28",
+  "sha256": "f9d79b7c0c3cf2815240350b8199d34f9fac88651e78e6abe2e6e37ec429c001",
+  "bytes": 159911,
+  "fetched_utc": "2026-12-14T13:10:14.673578+00:00"
+ },
+ {
+  "file": "2026-11-28_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-28",
+  "sha256": "fed39b1082bd5e8873c9a794f0ce97dea3a35d420b36f74e79ae371fd6d4f655",
+  "bytes": 157406,
+  "fetched_utc": "2026-12-14T13:10:15.866101+00:00"
+ },
+ {
+  "file": "2026-11-28_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-28",
+  "sha256": "54067880ef5a215dba16c700029c9a9232958324d0f685844929d73cbbae5815",
+  "bytes": 222732,
+  "fetched_utc": "2026-12-14T13:10:15.325488+00:00"
+ },
+ {
+  "file": "2026-11-27_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-27",
+  "sha256": "45ae98d50d616802d659a21207a040c30c814da3e593a30fa427ac7c97be3669",
+  "bytes": 122522,
+  "fetched_utc": "2026-12-14T13:10:15.997250+00:00"
+ },
+ {
+  "file": "2026-11-27_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-27",
+  "sha256": "90a8f58ac02fe76a1810b7c08a0d3eb443a329017f2e0dc0ca9cfacc971b71ff",
+  "bytes": 119943,
+  "fetched_utc": "2026-12-14T13:10:17.931327+00:00"
+ },
+ {
+  "file": "2026-11-27_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-27",
+  "sha256": "bf31e82a4753f08c151dfb7f214a4f78ab2c6ee054c98318f430926c25e2b3e0",
+  "bytes": 118718,
+  "fetched_utc": "2026-12-14T13:10:17.621361+00:00"
+ },
+ {
+  "file": "2026-11-27_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-27",
+  "sha256": "9071c2d0c1591d78c451736b93ba75b40fca13bbe44401cbef1486490bc1686f",
+  "bytes": 149719,
+  "fetched_utc": "2026-12-14T13:10:17.955801+00:00"
+ },
+ {
+  "file": "2026-11-26_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-26",
+  "sha256": "f37afee9ec6cbcdfd456b9d9ce96283d87980a3d15247ecbccfac6b1e997726b",
+  "bytes": 124325,
+  "fetched_utc": "2026-12-14T13:10:18.780288+00:00"
+ },
+ {
+  "file": "2026-11-26_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-26",
+  "sha256": "36a76d43aed138673443e179e075686f1584e9825e317de68e8b3d05a9655332",
+  "bytes": 122304,
+  "fetched_utc": "2026-12-14T13:10:19.784578+00:00"
+ },
+ {
+  "file": "2026-11-26_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-26",
+  "sha256": "25acf95659e06fced5454816bee24ad0b5869d87363b8d2c8012d4279fdf8815",
+  "bytes": 120956,
+  "fetched_utc": "2026-12-14T13:10:19.303686+00:00"
+ },
+ {
+  "file": "2026-11-26_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-26",
+  "sha256": "aff0c560b1b8096d0f03a108dcb09865ccb786f53576ffcbc1d94449bf2d1ccf",
+  "bytes": 154839,
+  "fetched_utc": "2026-12-14T13:10:20.992962+00:00"
+ },
+ {
+  "file": "2026-11-25_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-25",
+  "sha256": "fdfd01a1262895b9901cf56ddaa1bb679d210e39ec80172e7e18fd6d47f7b04d",
+  "bytes": 121179,
+  "fetched_utc": "2026-12-14T13:10:21.024961+00:00"
+ },
+ {
+  "file": "2026-11-25_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-25",
+  "sha256": "e0230e4dac706579de42c285d80b54dd6d201256aac7eea24db42d0f9ee28df6",
+  "bytes": 119052,
+  "fetched_utc": "2026-12-14T13:10:21.650458+00:00"
+ },
+ {
+  "file": "2026-11-25_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-25",
+  "sha256": "c4887a8cb60deb500019daabe395909ad938c4602ae0f06e3805193cee95d188",
+  "bytes": 117791,
+  "fetched_utc": "2026-12-14T13:10:22.637813+00:00"
+ },
+ {
+  "file": "2026-11-25_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-25",
+  "sha256": "d354981477c443cd03fe70bb5b3cc3fdeb323853f9f097fa3162bd1a351c835a",
+  "bytes": 148863,
+  "fetched_utc": "2026-12-14T13:10:22.720749+00:00"
+ },
+ {
+  "file": "2026-11-24_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-24",
+  "sha256": "2c9e6f86d8bb0dea9b764a05afcdd180979fb549140fad0692037bae726990c2",
+  "bytes": 121498,
+  "fetched_utc": "2026-12-14T13:10:24.177250+00:00"
+ },
+ {
+  "file": "2026-11-24_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-24",
+  "sha256": "9b7d982603e1ec1ce30e205471bb0ee68ca47766966e67f72710caab64f2be43",
+  "bytes": 118907,
+  "fetched_utc": "2026-12-14T13:10:25.058602+00:00"
+ },
+ {
+  "file": "2026-11-24_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-24",
+  "sha256": "1fdd46d7d4b3e84f914557abcfc4fcf5590647c14117132541df83423b4c1b89",
+  "bytes": 117636,
+  "fetched_utc": "2026-12-14T13:10:24.756589+00:00"
+ },
+ {
+  "file": "2026-11-24_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-24",
+  "sha256": "16f587fe8558b2708d67bb2beae22f671a13185e1d15bf80d74a3f3d4b5f4e7e",
+  "bytes": 148678,
+  "fetched_utc": "2026-12-14T13:10:25.732789+00:00"
+ },
+ {
+  "file": "2026-11-23_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-23",
+  "sha256": "c7b0b74ee6e55ab0bb00a9823e9f0ed8a6278b5c060d14b173a7c02056eb4441",
+  "bytes": 112227,
+  "fetched_utc": "2026-12-14T13:10:25.913080+00:00"
+ },
+ {
+  "file": "2026-11-23_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-23",
+  "sha256": "4fbcbe94451a8db4a539d3f0631380d5af82a676daf9f2b23dddb3229ff6934d",
+  "bytes": 109627,
+  "fetched_utc": "2026-12-14T13:10:27.043571+00:00"
+ },
+ {
+  "file": "2026-11-23_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-23",
+  "sha256": "3e0ad210337a6b858f562fdf049f298284df1f347ddbd5587c5a7c70e90d3686",
+  "bytes": 108725,
+  "fetched_utc": "2026-12-14T13:10:27.255584+00:00"
+ },
+ {
+  "file": "2026-11-23_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-23",
+  "sha256": "0b749c5ce8ced9019b782d36dede6ae6c176c2606fb0a9c25d43d58dd8c28fb8",
+  "bytes": 131190,
+  "fetched_utc": "2026-12-14T13:10:27.121949+00:00"
+ },
+ {
+  "file": "2026-11-22_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-22",
+  "sha256": "72eeef1882e03dcba9474c16c831409405056eff9ba5c4e9c54d8b4aa790356c",
+  "bytes": 144582,
+  "fetched_utc": "2026-12-14T13:10:29.119121+00:00"
+ },
+ {
+  "file": "2026-11-22_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-22",
+  "sha256": "a78215cf8e3b2e512a317b2d38e50c149e45911a0629decf5f6bb53005a4d8a8",
+  "bytes": 142997,
+  "fetched_utc": "2026-12-14T13:10:28.951777+00:00"
+ },
+ {
+  "file": "2026-11-22_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-22",
+  "sha256": "0427adc262c3438949a3f9f03cfb24e1b51c32432ac50524e6d0274fbe0e5355",
+  "bytes": 141007,
+  "fetched_utc": "2026-12-14T13:10:28.873580+00:00"
+ },
+ {
+  "file": "2026-11-22_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-22",
+  "sha256": "3fe3b7591ebd2b0154dbc5d2681e710205b016e6460ffa1dd9fdb3138f04c2e5",
+  "bytes": 192040,
+  "fetched_utc": "2026-12-14T13:10:30.290371+00:00"
+ },
+ {
+  "file": "2026-11-21_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-21",
+  "sha256": "8442152a11c725533ec592d27671cbb493a2e1342c6facad41e5d1ae8633b7bc",
+  "bytes": 157873,
+  "fetched_utc": "2026-12-14T13:10:30.898801+00:00"
+ },
+ {
+  "file": "2026-11-21_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-21",
+  "sha256": "fe5c4d7791c39aceb4a295e976465eb6e576ef6b452cc7911bd65d78171dca18",
+  "bytes": 156144,
+  "fetched_utc": "2026-12-14T13:10:30.596463+00:00"
+ },
+ {
+  "file": "2026-11-21_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-21",
+  "sha256": "b65c5bbc22df9981bcc2075bf1456ad23bafde12934fa33262b06df0087d790c",
+  "bytes": 153734,
+  "fetched_utc": "2026-12-14T13:10:31.520951+00:00"
+ },
+ {
+  "file": "2026-11-21_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-21",
+  "sha256": "e3bcb99268122b44269fff3a6be186700a8aad7e80624439c03b456e0e9bf51d",
+  "bytes": 216191,
+  "fetched_utc": "2026-12-14T13:10:32.282597+00:00"
+ },
+ {
+  "file": "2026-11-20_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-20",
+  "sha256": "a34fe0c944aa3c52670df224c0ecf292867ed9cbc2b4f2da76355500f5d4b0ac",
+  "bytes": 112150,
+  "fetched_utc": "2026-12-14T13:10:32.656410+00:00"
+ },
+ {
+  "file": "2026-11-20_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-20",
+  "sha256": "33b7dac213a619ae6d4f0ffdf8c90f0b6554114091d87b3eb3ed332445c0cbf8",
+  "bytes": 109560,
+  "fetched_utc": "2026-12-14T13:10:33.059625+00:00"
+ },
+ {
+  "file": "2026-11-20_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-20",
+  "sha256": "e580d85a06c1da611b73b28fd4f9b48a492d2708d2c5df870df29d175e08d58d",
+  "bytes": 108640,
+  "fetched_utc": "2026-12-14T13:10:34.042947+00:00"
+ },
+ {
+  "file": "2026-11-20_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-20",
+  "sha256": "108b9941773f9ddf45b97b4bd80f72fa05b95ea558f7560316315cc2bf8555cc",
+  "bytes": 131123,
+  "fetched_utc": "2026-12-14T13:10:33.855250+00:00"
+ },
+ {
+  "file": "2026-11-19_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-19",
+  "sha256": "780d712043cf5768d30f1894a15ced379e012c98f90317fe84a3a12fd4106892",
+  "bytes": 98747,
+  "fetched_utc": "2026-12-14T13:10:35.285635+00:00"
+ },
+ {
+  "file": "2026-11-19_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-19",
+  "sha256": "660c9db078a84a36f1075cb378ca06fdc8303846e5fee4d5cb0360559662d367",
+  "bytes": 95594,
+  "fetched_utc": "2026-12-14T13:10:35.531624+00:00"
+ },
+ {
+  "file": "2026-11-19_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-19",
+  "sha256": "ec4bcdba558d60a8702702fd04f176357b7d3b71843adbba357457881244c1cc",
+  "bytes": 95122,
+  "fetched_utc": "2026-12-14T13:10:35.176834+00:00"
+ },
+ {
+  "file": "2026-11-19_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-19",
+  "sha256": "a9ede6bb3f630bfeac3dfcb6f02afd8d0c2c7303575fa03a4e15ff3a4bb1f3cf",
+  "bytes": 106151,
+  "fetched_utc": "2026-12-14T13:10:36.609974+00:00"
+ },
+ {
+  "file": "2026-11-18_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-18",
+  "sha256": "04e1582563821b090f86c3b162e191935821804e3e7c12a6bba43571d29e5f83",
+  "bytes": 98707,
+  "fetched_utc": "2026-12-14T13:10:36.591765+00:00"
+ },
+ {
+  "file": "2026-11-18_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-18",
+  "sha256": "e690eaf18f36ff09120a22c8f64364d7d034113b927b2140700c9f68c4f9d21f",
+  "bytes": 95558,
+  "fetched_utc": "2026-12-14T13:10:36.600223+00:00"
+ },
+ {
+  "file": "2026-11-18_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-18",
+  "sha256": "18087f48aacfa3fb296b7708e46b9865148441443ba74810ed3814ff8e82cba0",
+  "bytes": 95080,
+  "fetched_utc": "2026-12-14T13:10:37.923772+00:00"
+ },
+ {
+  "file": "2026-11-18_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-18",
+  "sha256": "f6e27b6cefc33b17f89a179163bbd98f2dc9fadfdbec2076901965d0bbc20c60",
+  "bytes": 106125,
+  "fetched_utc": "2026-12-14T13:10:38.055208+00:00"
+ },
+ {
+  "file": "2026-11-17_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-17",
+  "sha256": "b7dcb01ecfb371280bd8ee6cb6bad4e5f7eada0173ff3e0cac657065931ded66",
+  "bytes": 117726,
+  "fetched_utc": "2026-12-14T13:10:37.687412+00:00"
+ },
+ {
+  "file": "2026-11-17_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-17",
+  "sha256": "d690e154cf4f4b7c360b72e45244e2a7e2621f9d6ec398352e8a2dd8c4cd7332",
+  "bytes": 111907,
+  "fetched_utc": "2026-12-14T13:10:39.108788+00:00"
+ },
+ {
+  "file": "2026-11-17_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-17",
+  "sha256": "a4fa9fe37222900e6a8cae81c116201bd5ff7396ea9aa2ee9635402814a6e3b9",
+  "bytes": 114174,
+  "fetched_utc": "2026-12-14T13:10:39.583171+00:00"
+ },
+ {
+  "file": "2026-11-17_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-17",
+  "sha256": "73dc97d04c11072f47f8ead0e198481dc9571aafc0387ccd0dd9fe1e359b3b3c",
+  "bytes": 142395,
+  "fetched_utc": "2026-12-14T13:10:39.117757+00:00"
+ },
+ {
+  "file": "2026-11-16_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-16",
+  "sha256": "d383f86b019fa5b6371040b2f243c44bf88b31504a1a5c9fce40dcf91c2f31a5",
+  "bytes": 111428,
+  "fetched_utc": "2026-12-14T13:10:40.649089+00:00"
+ },
+ {
+  "file": "2026-11-16_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-16",
+  "sha256": "71f4cac08eb9386cc0738dfdc0bbc600106beefb4288521d05348a51b4843697",
+  "bytes": 108575,
+  "fetched_utc": "2026-12-14T13:10:40.111148+00:00"
+ },
+ {
+  "file": "2026-11-16_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-16",
+  "sha256": "674c75eaca552b4ddd7265b11fb8ef377214c88a2d5ff6bd9ff7620dcf0539a8",
+  "bytes": 107661,
+  "fetched_utc": "2026-12-14T13:10:41.056462+00:00"
+ },
+ {
+  "file": "2026-11-16_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-16",
+  "sha256": "faaf18d01be64efc3a39ab3c6c37e54cf4b057e515565d63a66b587c353e19bc",
+  "bytes": 130152,
+  "fetched_utc": "2026-12-14T13:10:41.523493+00:00"
+ },
+ {
+  "file": "2026-11-15_269.html",
+  "url": "https://trade.500.com/jczq/?date=2026-11-15",
+  "sha256": "082c38a70d14d042e77bf4b7f539cd3c82b4fe08e813f3b85c77895308a05f25",
+  "bytes": 121262,
+  "fetched_utc": "2026-12-14T13:10:42.042310+00:00"
+ },
+ {
+  "file": "2026-11-15_272.html",
+  "url": "https://trade.500.com/jczq/?playid=272&g=2&date=2026-11-15",
+  "sha256": "ade8637108f7a4b203718d954602d22b3b9d6800d01014dd9b712fc3cedf6fe6",
+  "bytes": 115446,
+  "fetched_utc": "2026-12-14T13:10:42.655942+00:00"
+ },
+ {
+  "file": "2026-11-15_270.html",
+  "url": "https://trade.500.com/jczq/?playid=270&g=2&date=2026-11-15",
+  "sha256": "501eb331d4c1d28b6c1d5c83a0f26ee160746209deffae81b0a26d2330a82e2e",
+  "bytes": 117617,
+  "fetched_utc": "2026-12-14T13:10:42.895447+00:00"
+ },
+ {
+  "file": "2026-11-15_271.html",
+  "url": "https://trade.500.com/jczq/?playid=271&g=2&date=2026-11-15",
+  "sha256": "58ad56759a761144f406ce3b9feb8d7e45aed2cf9b893a307607835541602728",
+  "bytes": 148687,
+  "fetched_utc": "2026-12-14T13:10:43.066673+00:00"
+ }
+]

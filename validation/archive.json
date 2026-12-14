@@ -1,0 +1,88 @@
+{
+ "1412": {
+  "wdl_top1": 5,
+  "wdl_top2": 8,
+  "jc_top1": 6,
+  "jc_top2": 7,
+  "goal_top1": 2,
+  "goal_top2": 5,
+  "goal_top3": 7,
+  "score_top3": 2,
+  "htft_top1": 3,
+  "htft_top2": 4,
+  "halftime_equals_fulltime": 5,
+  "shift_after_80": 2,
+  "goals_first_half": 16,
+  "goals_full": 33,
+  "jc_actual_replacements": 0,
+  "goal_actual_replacements": 0,
+  "wdl_n": 9,
+  "score_top1": 2
+ },
+ "R6321_20261210_four_module_audit": 7,
+ "R6321_20261210_research": 9,
+ "git_blobs": 18,
+ "inventory": 495,
+ "reference_denominators": {
+  "2026-12-05": [
+   23,
+   23,
+   null,
+   23,
+   23,
+   null,
+   23,
+   23
+  ],
+  "2026-12-06": [
+   21,
+   21,
+   22,
+   22,
+   22,
+   22,
+   22,
+   22
+  ],
+  "2026-12-07": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "2026-12-08": [
+   8,
+   8,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10
+  ],
+  "2026-12-09": [
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10
+  ],
+  "2026-12-10": [
+   9,
+   9,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10
+  ]
+ }
+}
