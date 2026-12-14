@@ -1,0 +1,12 @@
+{
+ "start":"2025-01-01", "warmup_end_exclusive":"2025-04-01",
+ "validation_folds":["2025-07-01","2025-09-01","2025-11-01","2026-01-01"],
+ "holdout":["2026-01-01","2026-06-01"],
+ "diagnostic_after":"2026-06-01","last":"2026-12-13",
+ "holdout_policy":"single fit; update lagged state after prior dates only; no architecture selection on test; previous external exposure unknown",
+ "primary":"paired mean exact score log loss vs Avg first snapshot proxy",
+ "selection":"min pooled validation score log loss by module; outcome by WDL LL, HT by HTFT LL, goal calibrator by goal LL. L combines validated changes, only keep if pooled score LL lower than A, otherwise retain A and report challenger. No promotion.",
+ "paired":"95% paired bootstrap by calendar date; Holm across reported hypothesis family",
+ "cps_pp":[0.5,1,2,3,4,5],
+ "fr_level":1, "production_frozen":true,"formal_core":[],"minimum_verified_n":100,"minimum_wdl":0.45,"minimum_jc":0.55
+}
