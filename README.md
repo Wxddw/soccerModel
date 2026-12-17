@@ -1,5 +1,7 @@
 # soccerModel — 足球量化模型研究归档
 
+**[逐场复盘入口](replay/README.md)** · `python replay/history.py` · [R6.3.24 研究说明](README.R6324.md)
+
 2026-12-11 归档分支。M79.3.6 Production 保持冻结。此仓库不是正式上线或已认证的预测系统。
 
 | 内容 | 路径 |
